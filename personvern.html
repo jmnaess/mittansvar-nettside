@@ -30,6 +30,35 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color
 ul.features{padding-left:0;list-style:none}
 ul.features li{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:14px 16px;margin:10px 0}
 ul.features b{display:block}
+
+.hero{background:#FFF4D1;border-radius:28px;padding:36px 24px 0;margin:0 -4px;overflow:hidden;position:relative}
+@media (prefers-color-scheme:dark){.hero{background:#2A231B}}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:28px;align-items:end}
+@media (min-width:760px){.hero-grid{grid-template-columns:1.1fr 1fr}.wrap.wide{max-width:980px}.hero{padding:56px 48px 0}}
+.fox{width:84px;height:84px;border-radius:22px;overflow:hidden;box-shadow:0 6px 18px rgba(43,33,24,.15)}
+.hero h1{font-family:ui-rounded,"SF Pro Rounded",system-ui,sans-serif;font-size:44px;line-height:1.05;margin:20px 0 12px;letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--primary)}
+.hero p{font-size:19px;color:var(--muted);margin:0 0 20px;max-width:30ch}
+.badge{display:inline-block;background:var(--text);color:var(--bg);border-radius:999px;padding:10px 18px;font-weight:700;font-size:15px;margin-bottom:36px}
+.phone{justify-self:center;width:280px;background:#1C1712;border-radius:40px 40px 0 0;padding:12px 12px 0;box-shadow:0 20px 50px rgba(43,33,24,.25)}
+.screen{line-height:1.3;background:#FFFDF7;border-radius:30px 30px 0 0;padding:20px 14px 18px;color:#2B2118;height:330px;overflow:hidden}
+.screen h3{font-family:ui-rounded,system-ui,sans-serif;margin:0 0 12px;font-size:22px}
+.pcard{background:#fff;border-radius:16px;box-shadow:0 1px 4px rgba(43,33,24,.08);padding:10px 12px;margin-bottom:10px}
+.phead{display:flex;align-items:center;gap:8px;font-weight:800;font-size:15px;margin-bottom:6px}
+.av{width:26px;height:26px;border-radius:13px;display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;border:2px solid}
+.tally{margin-left:auto;font-size:12px;color:#6B5E52;font-weight:700}
+.trow{display:flex;align-items:center;gap:8px;font-size:14px;padding:5px 0}
+.tick{width:20px;height:20px;border-radius:10px;border:2px solid #CFC5B6;flex:none}
+.tick.on{background:#0E6E6E;border-color:#0E6E6E;position:relative}
+.tick.on:after{content:"";position:absolute;left:5px;top:2px;width:5px;height:9px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.done{text-decoration:line-through;color:#9A8E80}
+.kr{white-space:nowrap;margin-left:auto;background:#FFF1C2;color:#6E4D00;font-size:11px;font-weight:800;padding:2px 7px;border-radius:9px}
+.tiles{display:grid;grid-template-columns:1fr;gap:12px;margin:28px 0}
+@media (min-width:760px){.tiles{grid-template-columns:repeat(3,1fr)}}
+.tile{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:20px}
+.tile .ic{width:44px;height:44px;border-radius:12px;background:var(--tint);color:var(--primary);display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.tile b{display:block;font-size:18px;margin-bottom:4px}
+.tile span{color:var(--muted);font-size:15px}
 </style>
 </head>
 <body>
@@ -38,7 +67,7 @@ ul.features b{display:block}
 <nav><a href="personvern.html">Personvern</a><a href="support.html">Support</a></nav></header>
 <main>
 <h1 id="personvernerklring">Personvernerklæring</h1>
-<p class="meta">Sist oppdatert: 19. november 2026</p>
+<p class="meta">Sist oppdatert: 22. november 2026</p>
 <h2 id="om-denne-erklringen">Om denne erklæringen</h2>
 <p>MittAnsvar er en app der familier holder oversikt over oppgaver hjemme, lønn for barna og vedlikehold av boligen gjennom året. Appen brukes av både voksne og barn. Derfor er vi ekstra forsiktige med opplysningene vi behandler.</p>
 <p>Behandlingsansvarlig er John Martin Næss. Du når oss på <a href="mailto:personvern@mittansvar.app">personvern@mittansvar.app</a>.</p>
@@ -61,7 +90,7 @@ ul.features b{display:block}
 <tr>
 <td>Barn</td>
 <td>Visningsnavn, valgt figur, eventuelt profilbilde og eventuelt fødselsår (frivillig, legges inn av en voksen). Ingen e-post, telefonnummer eller fullstendig fødselsdato</td>
-<td>For å vise barnets oppgaver og lønn, og for å tilpasse forslag til barnets alder</td>
+<td>For å vise barnets oppgaver og lønn, og for å tilpasse forslag og familieskjermen til barnets alder</td>
 </tr>
 <tr>
 <td>Husstanden</td>
@@ -75,13 +104,23 @@ ul.features b{display:block}
 </tr>
 <tr>
 <td>Lønn</td>
-<td>Beløp per oppgave, opptjent, godkjent og utbetalt lønn per barn</td>
+<td>Beløp per oppgave, opptjent, godkjent og utbetalt lønn per barn, ekstra lønn med en eventuell kort begrunnelse fra en voksen, og eventuelt forskudd (regnes ut fra lønn og utbetalinger, lagres ikke for seg)</td>
 <td>For at barn og voksne skal se hva barnet har tjent</td>
 </tr>
 <tr>
+<td>Barnas egne oppgaver og spørsmål om lønn</td>
+<td>Kort tekst barnet skriver selv (maks 60 tegn), om det er gjort, og eventuelt ønsket lønn</td>
+<td>For at barna selv kan ta initiativ og spørre om lønn</td>
+</tr>
+<tr>
 <td>Hjemprofil</td>
-<td>Boligtype og om dere har hage, bil, hytte, varmepumpe, peis, ventilasjon, vannbåren varme, brønn og type avløp</td>
-<td>For å foreslå relevante vedlikeholdsoppgaver</td>
+<td>Boligtype og om dere har hage, kjæledyr, bil, hytte, varmepumpe, peis, ventilasjon, vannbåren varme, brønn og type avløp</td>
+<td>For å foreslå relevante vedlikeholds- og hverdagsoppgaver, for eksempel å gå tur med hunden</td>
+</tr>
+<tr>
+<td>Beredskapslager</td>
+<td>Hvilke varer fra DSBs råd om egenberedskap husstanden har på plass, og eventuelle holdbarhetsdatoer. Vi lagrer bare om «Legemidler for minst sju dager» er på plass, ikke hvilke legemidler noen bruker</td>
+<td>For å holde oversikt over beredskapslageret og minne voksne på varer som går ut på dato</td>
 </tr>
 <tr>
 <td>Enheter</td>
@@ -92,10 +131,11 @@ ul.features b{display:block}
 </table>
 <p>Påminnelser lages og lagres bare på din egen enhet. Valget av lyst eller mørkt tema lagres også bare på enheten.</p>
 <p>Vi samler ikke inn posisjon, kontakter, helseopplysninger eller annet som ikke trengs for å bruke appen.</p>
+<p>Lenker til DSB i appen åpnes i nettleseren din. Appen sender ingen opplysninger til DSB.</p>
 <h2 id="grunnlaget-for-behandlingen">Grunnlaget for behandlingen</h2>
 <p>Vi behandler opplysningene for å levere tjenesten du har bedt om. Grunnlaget er avtalen med deg som voksen bruker (personvernforordningen artikkel 6 nr. 1 bokstav b).</p>
 <p>Profilbilder er frivillige. De lagres bare når en voksen i husstanden velger å legge dem inn, og kan fjernes når som helst.</p>
-<p><strong>Barn.</strong> Det er foreldre eller andre voksne i husstanden som legger inn barn og kobler barnets enhet. Barn kan ikke opprette egen konto. Den voksne er ansvarlig for at barnet og den andre forelderen er kjent med hvordan appen brukes. Vi bruker ikke barns opplysninger til noe annet enn å vise dem i familiens egen oversikt.</p>
+<p><strong>Barn.</strong> Det er foreldre eller andre voksne i husstanden som legger inn barn og kobler barnets enhet. Barn kan ikke opprette egen konto. Den voksne er ansvarlig for at barnet og den andre forelderen er kjent med hvordan appen brukes. Vi bruker ikke barns opplysninger til noe annet enn å vise dem i familiens egen oversikt. Barn kan selv skrive korte tekster når de legger inn en oppgave eller spør om lønn. Oppgaver barnet legger inn, vises for hele husstanden, også på familieskjermen. Spørsmål om lønn ser bare barnet selv og de voksne. Vi ber barna ikke skrive opplysninger om andre. En voksen kan slå funksjonen av. Barn ser navn, figur og bilde på søsknene sine, men ikke fødselsåret deres.</p>
 <h2 id="profilbilder">Profilbilder</h2>
 <ul>
 <li><strong>Hvem legger inn:</strong> Bare voksne i husstanden kan laste opp eller slette profilbilder, også av barna. Barnet kan selv velge om figuren eller bildet skal vises.</li>
@@ -124,6 +164,11 @@ ul.features b{display:block}
 <td>Bare sin egen</td>
 </tr>
 <tr>
+<td>Spørsmål om lønn og ekstra lønn</td>
+<td>Alle barnas</td>
+<td>Bare sine egne</td>
+</tr>
+<tr>
 <td>Historikk over utførte oppgaver</td>
 <td>Alle</td>
 <td>Bare sin egen</td>
@@ -138,11 +183,16 @@ ul.features b{display:block}
 <td>Laster opp og sletter</td>
 <td>Velger figur eller bilde for seg selv</td>
 </tr>
+<tr>
+<td>Beredskapslager</td>
+<td>Ser og endrer</td>
+<td>Kan ikke endre, ser det ikke i appen</td>
+</tr>
 </tbody>
 </table>
 <p>Ingen utenfor husstanden ser opplysningene deres. Tilgangen styres i databasen, ikke bare i appen.</p>
 <p><strong>Barnas innlogging.</strong> Barn logger ikke inn med e-post eller passord. En voksen kobler barnets enhet til husstanden med en QR-kode eller en kode på 8 tegn. Enheten får da en anonym innlogging som bare gir tilgang til barnets egen visning. En voksen kan koble fra enheten når som helst, og barnet kan logge ut selv.</p>
-<p><strong>Familieskjerm.</strong> En voksen kan koble en felles skjerm, for eksempel et nettbrett på kjøkkenet, til husstanden på samme måte som barnas enheter. Skjermen viser dagens oppgaver for alle, og for hver person hva som kommer de neste dagene og hva som er gjort de siste tre dagene, med beløp per oppgave. Den viser ikke saldo, utbetalinger eller hjemprofil. Alle som står ved skjermen, kan krysse av oppgaver. Skjermen kan kobles fra både på selve skjermen og fra en voksens mobil.</p>
+<p><strong>Familieskjerm.</strong> En voksen kan koble en felles skjerm, for eksempel et nettbrett på kjøkkenet, til husstanden på samme måte som barnas enheter. Skjermen viser dagens oppgaver for alle, og for hver person hva som kommer de neste dagene og hva som er gjort de siste tre dagene, med beløp per oppgave. Skjermen viser også barnas fødselsår, hvis det er lagt inn, og tilpasser visningen og feiringen etter alder. Den viser ikke saldo, utbetalinger, hjemprofil eller beredskapslager. Alle som står ved skjermen, kan krysse av oppgaver. Skjermen kan kobles fra både på selve skjermen og fra en voksens mobil.</p>
 <h2 id="hvor-opplysningene-lagres">Hvor opplysningene lagres</h2>
 <p>Alt dere legger inn i appen, også profilbilder, lagres i EU/EØS. Vi bruker disse leverandørene (databehandlere), som bare behandler opplysningene på våre vegne:</p>
 <table>
@@ -176,13 +226,15 @@ ul.features b{display:block}
 </tr>
 </tbody>
 </table>
-<p>Vi selger aldri opplysningene dine og deler dem ikke med noen andre, med mindre loven krever det.</p>
+<p>Vi har databehandleravtale med hver leverandør. Vi selger aldri opplysningene dine og deler dem ikke med noen andre, med mindre loven krever det.</p>
 <h2 id="hvor-lenge-vi-lagrer-og-sletting">Hvor lenge vi lagrer, og sletting</h2>
 <p>Vi lagrer opplysningene så lenge du har konto. Du kan slette kontoen selv i appen, under Innstillinger.</p>
 <ul>
 <li><strong>Du sletter kontoen din og det finnes andre voksne i husstanden:</strong> Kontoen, profilen og profilbildet ditt slettes. Oppgaver barna har gjort, blir stående i husstanden, men uten kobling til deg.</li>
-<li><strong>Du er den siste voksne i husstanden:</strong> Hele husstanden slettes, med alle barn, oppgaver, lønn, hjemprofil og profilbilder.</li>
+<li><strong>Du er den siste voksne i husstanden:</strong> Hele husstanden slettes, med alle barn, oppgaver, lønn, hjemprofil, beredskapslager og profilbilder.</li>
 <li><strong>En voksen fjerner et barn:</strong> Barnets profil, profilbilde, oppgaver og lønnshistorikk slettes.</li>
+<li><strong>Du forlater husstanden, eller en annen voksen fjerner deg:</strong> Medlemskapet ditt, dine egne avkrysninger og profilbildet ditt slettes. Kontoen din består til du sletter den. Oppgaver som sto på deg, blir felles. Det barna har gjort, lønn og utbetalinger blir stående i husstanden uten kobling til deg. Blir du fjernet, lagrer vi navnet på hjemmet til du har sett beskjeden om det. Alle voksne i en husstand kan fjerne hverandre.</li>
+<li><strong>Spørsmål om lønn:</strong> Spørsmål som er godkjent eller avslått, slettes automatisk etter 30 dager. Ekstra lønn og oppgaver barnet har lagt inn, ligger i historikken til en voksen fjerner dem, eller til barnet eller husstanden slettes.</li>
 <li><strong>Sikkerhetskopier:</strong> Slettede opplysninger kan finnes i sikkerhetskopier i opptil 7 dager før de forsvinner helt.</li>
 </ul>
 <p>Om du har prøveperiode eller abonnement, endrer ikke dette noe. Når sikkerhetskopiene er utløpt, finnes ingen av opplysningene dine hos oss.</p>

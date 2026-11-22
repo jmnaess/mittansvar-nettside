@@ -1,6 +1,6 @@
 # Personvernerklæring
 
-Sist oppdatert: 19. november 2026
+Sist oppdatert: 22. november 2026
 
 ## Om denne erklæringen
 
@@ -15,16 +15,20 @@ Denne erklæringen forklarer hvilke opplysninger appen lagrer, hvorfor, hvem som
 | Hvem | Opplysninger | Hvorfor |
 | --- | --- | --- |
 | Voksne | E-postadresse, visningsnavn, valgt figur og eventuelt profilbilde | For å logge inn og vise hvem som gjør hva |
-| Barn | Visningsnavn, valgt figur, eventuelt profilbilde og eventuelt fødselsår (frivillig, legges inn av en voksen). Ingen e-post, telefonnummer eller fullstendig fødselsdato | For å vise barnets oppgaver og lønn, og for å tilpasse forslag til barnets alder |
+| Barn | Visningsnavn, valgt figur, eventuelt profilbilde og eventuelt fødselsår (frivillig, legges inn av en voksen). Ingen e-post, telefonnummer eller fullstendig fødselsdato | For å vise barnets oppgaver og lønn, og for å tilpasse forslag og familieskjermen til barnets alder |
 | Husstanden | Navn på husstanden, tidssone, hvem som er med, og invitasjonskoder | For å samle familien i én felles oversikt |
 | Oppgaver | Oppgaver, frister, gjentakelser, hvem som har gjort hva og når, utsettelser | Selve formålet med appen |
-| Lønn | Beløp per oppgave, opptjent, godkjent og utbetalt lønn per barn | For at barn og voksne skal se hva barnet har tjent |
-| Hjemprofil | Boligtype og om dere har hage, bil, hytte, varmepumpe, peis, ventilasjon, vannbåren varme, brønn og type avløp | For å foreslå relevante vedlikeholdsoppgaver |
+| Lønn | Beløp per oppgave, opptjent, godkjent og utbetalt lønn per barn, ekstra lønn med en eventuell kort begrunnelse fra en voksen, og eventuelt forskudd (regnes ut fra lønn og utbetalinger, lagres ikke for seg) | For at barn og voksne skal se hva barnet har tjent |
+| Barnas egne oppgaver og spørsmål om lønn | Kort tekst barnet skriver selv (maks 60 tegn), om det er gjort, og eventuelt ønsket lønn | For at barna selv kan ta initiativ og spørre om lønn |
+| Hjemprofil | Boligtype og om dere har hage, kjæledyr, bil, hytte, varmepumpe, peis, ventilasjon, vannbåren varme, brønn og type avløp | For å foreslå relevante vedlikeholds- og hverdagsoppgaver, for eksempel å gå tur med hunden |
+| Beredskapslager | Hvilke varer fra DSBs råd om egenberedskap husstanden har på plass, og eventuelle holdbarhetsdatoer. Vi lagrer bare om «Legemidler for minst sju dager» er på plass, ikke hvilke legemidler noen bruker | For å holde oversikt over beredskapslageret og minne voksne på varer som går ut på dato |
 | Enheter | En teknisk kobling mellom barnets enhet eller familieskjermen og husstanden | For at barnet kan bruke appen uten egen e-post |
 
 Påminnelser lages og lagres bare på din egen enhet. Valget av lyst eller mørkt tema lagres også bare på enheten.
 
 Vi samler ikke inn posisjon, kontakter, helseopplysninger eller annet som ikke trengs for å bruke appen.
+
+Lenker til DSB i appen åpnes i nettleseren din. Appen sender ingen opplysninger til DSB.
 
 ## Grunnlaget for behandlingen
 
@@ -32,7 +36,7 @@ Vi behandler opplysningene for å levere tjenesten du har bedt om. Grunnlaget er
 
 Profilbilder er frivillige. De lagres bare når en voksen i husstanden velger å legge dem inn, og kan fjernes når som helst.
 
-**Barn.** Det er foreldre eller andre voksne i husstanden som legger inn barn og kobler barnets enhet. Barn kan ikke opprette egen konto. Den voksne er ansvarlig for at barnet og den andre forelderen er kjent med hvordan appen brukes. Vi bruker ikke barns opplysninger til noe annet enn å vise dem i familiens egen oversikt.
+**Barn.** Det er foreldre eller andre voksne i husstanden som legger inn barn og kobler barnets enhet. Barn kan ikke opprette egen konto. Den voksne er ansvarlig for at barnet og den andre forelderen er kjent med hvordan appen brukes. Vi bruker ikke barns opplysninger til noe annet enn å vise dem i familiens egen oversikt. Barn kan selv skrive korte tekster når de legger inn en oppgave eller spør om lønn. Oppgaver barnet legger inn, vises for hele husstanden, også på familieskjermen. Spørsmål om lønn ser bare barnet selv og de voksne. Vi ber barna ikke skrive opplysninger om andre. En voksen kan slå funksjonen av. Barn ser navn, figur og bilde på søsknene sine, men ikke fødselsåret deres.
 
 ## Profilbilder
 
@@ -43,19 +47,21 @@ Profilbilder er frivillige. De lagres bare når en voksen i husstanden velger å
 
 ## Hvem ser hva i husstanden
 
-|  | Voksne | Barn |
+| | Voksne | Barn |
 | --- | --- | --- |
 | Oppgaver og hvem som har gjort dem | Alt i husstanden | Felles oppgaver og egne oppgaver |
 | Lønn og saldo | Alle barns lønn | Bare sin egen |
+| Spørsmål om lønn og ekstra lønn | Alle barnas | Bare sine egne |
 | Historikk over utførte oppgaver | Alle | Bare sin egen |
 | Hjemprofil | Ser og endrer | Kan ikke endre, ser den ikke i appen |
 | Profilbilder | Laster opp og sletter | Velger figur eller bilde for seg selv |
+| Beredskapslager | Ser og endrer | Kan ikke endre, ser det ikke i appen |
 
 Ingen utenfor husstanden ser opplysningene deres. Tilgangen styres i databasen, ikke bare i appen.
 
 **Barnas innlogging.** Barn logger ikke inn med e-post eller passord. En voksen kobler barnets enhet til husstanden med en QR-kode eller en kode på 8 tegn. Enheten får da en anonym innlogging som bare gir tilgang til barnets egen visning. En voksen kan koble fra enheten når som helst, og barnet kan logge ut selv.
 
-**Familieskjerm.** En voksen kan koble en felles skjerm, for eksempel et nettbrett på kjøkkenet, til husstanden på samme måte som barnas enheter. Skjermen viser dagens oppgaver for alle, og for hver person hva som kommer de neste dagene og hva som er gjort de siste tre dagene, med beløp per oppgave. Den viser ikke saldo, utbetalinger eller hjemprofil. Alle som står ved skjermen, kan krysse av oppgaver. Skjermen kan kobles fra både på selve skjermen og fra en voksens mobil.
+**Familieskjerm.** En voksen kan koble en felles skjerm, for eksempel et nettbrett på kjøkkenet, til husstanden på samme måte som barnas enheter. Skjermen viser dagens oppgaver for alle, og for hver person hva som kommer de neste dagene og hva som er gjort de siste tre dagene, med beløp per oppgave. Skjermen viser også barnas fødselsår, hvis det er lagt inn, og tilpasser visningen og feiringen etter alder. Den viser ikke saldo, utbetalinger, hjemprofil eller beredskapslager. Alle som står ved skjermen, kan krysse av oppgaver. Skjermen kan kobles fra både på selve skjermen og fra en voksens mobil.
 
 ## Hvor opplysningene lagres
 
@@ -68,15 +74,17 @@ Alt dere legger inn i appen, også profilbilder, lagres i EU/EØS. Vi bruker dis
 | ImprovMX og Google (Gmail) | Videresender og lagrer e-post du sender til oss | USA (amerikanske selskaper) |
 | Apple og Google | Distribuerer appen gjennom App Store og Google Play | Etter deres egne vilkår |
 
-Vi selger aldri opplysningene dine og deler dem ikke med noen andre, med mindre loven krever det.
+Vi har databehandleravtale med hver leverandør. Vi selger aldri opplysningene dine og deler dem ikke med noen andre, med mindre loven krever det.
 
 ## Hvor lenge vi lagrer, og sletting
 
 Vi lagrer opplysningene så lenge du har konto. Du kan slette kontoen selv i appen, under Innstillinger.
 
 - **Du sletter kontoen din og det finnes andre voksne i husstanden:** Kontoen, profilen og profilbildet ditt slettes. Oppgaver barna har gjort, blir stående i husstanden, men uten kobling til deg.
-- **Du er den siste voksne i husstanden:** Hele husstanden slettes, med alle barn, oppgaver, lønn, hjemprofil og profilbilder.
+- **Du er den siste voksne i husstanden:** Hele husstanden slettes, med alle barn, oppgaver, lønn, hjemprofil, beredskapslager og profilbilder.
 - **En voksen fjerner et barn:** Barnets profil, profilbilde, oppgaver og lønnshistorikk slettes.
+- **Du forlater husstanden, eller en annen voksen fjerner deg:** Medlemskapet ditt, dine egne avkrysninger og profilbildet ditt slettes. Kontoen din består til du sletter den. Oppgaver som sto på deg, blir felles. Det barna har gjort, lønn og utbetalinger blir stående i husstanden uten kobling til deg. Blir du fjernet, lagrer vi navnet på hjemmet til du har sett beskjeden om det. Alle voksne i en husstand kan fjerne hverandre.
+- **Spørsmål om lønn:** Spørsmål som er godkjent eller avslått, slettes automatisk etter 30 dager. Ekstra lønn og oppgaver barnet har lagt inn, ligger i historikken til en voksen fjerner dem, eller til barnet eller husstanden slettes.
 - **Sikkerhetskopier:** Slettede opplysninger kan finnes i sikkerhetskopier i opptil 7 dager før de forsvinner helt.
 
 Om du har prøveperiode eller abonnement, endrer ikke dette noe. Når sikkerhetskopiene er utløpt, finnes ingen av opplysningene dine hos oss.
