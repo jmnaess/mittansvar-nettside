@@ -1,6 +1,6 @@
 # Personvernerklæring
 
-Sist oppdatert: 24. november 2026
+Sist oppdatert: 27. november 2026
 
 ## Om denne erklæringen
 
@@ -23,8 +23,9 @@ Denne erklæringen forklarer hvilke opplysninger appen lagrer, hvorfor, hvem som
 | Hjemprofil | Boligtype og om dere har hage, kjæledyr, bil, hytte, varmepumpe, peis, ventilasjon, vannbåren varme, brønn og type avløp | For å foreslå relevante vedlikeholds- og hverdagsoppgaver, for eksempel å gå tur med hunden |
 | Beredskapslager | Hvilke varer fra DSBs råd om egenberedskap husstanden har på plass, og eventuelle holdbarhetsdatoer. Vi lagrer bare om «Legemidler for minst sju dager» er på plass, ikke hvilke legemidler noen bruker | For å holde oversikt over beredskapslageret og minne voksne på varer som går ut på dato |
 | Enheter | En teknisk kobling mellom barnets enhet eller familieskjermen og husstanden | For at barnet kan bruke appen uten egen e-post |
+| Varsler | En teknisk adresse (push-token) for hver enhet som har slått på «Beskjeder fra familien», og en kortvarig kø over hva det skal varsles om. Køen har bare interne henvisninger, ingen tekst | For å gi beskjed når noe i hjemmet venter på deg |
 
-Påminnelser lages og lagres bare på din egen enhet. Valget av lyst eller mørkt tema lagres også bare på enheten.
+Påminnelser om dagens oppgaver lages og lagres bare på din egen enhet. Valget av lyst eller mørkt tema lagres også bare på enheten.
 
 Vi samler ikke inn posisjon, kontakter, helseopplysninger eller annet som ikke trengs for å bruke appen.
 
@@ -65,12 +66,13 @@ Ingen utenfor husstanden ser opplysningene deres. Tilgangen styres i databasen, 
 
 ## Hvor opplysningene lagres
 
-Alt dere legger inn i appen, også profilbilder, lagres i EU/EØS. Vi bruker disse leverandørene (databehandlere), som bare behandler opplysningene på våre vegne:
+Alt dere legger inn i appen, også profilbilder, lagres i EU/EØS. Varsler fra familien er et unntak, se «Reklame, sporing og varsler». Vi bruker disse leverandørene (databehandlere), som bare behandler opplysningene på våre vegne:
 
 | Leverandør | Hva | Hvor |
 | --- | --- | --- |
 | Supabase | Database, innlogging og lagring av profilbilder | Datasenter i Irland (EU) |
 | Resend | Sender innloggingskoder på e-post | Irland (EU) |
+| Expo (650 Industries) | Sender varsler videre til Apple, som leverer dem til enheten | USA |
 | ImprovMX og Google (Gmail) | Videresender og lagrer e-post du sender til oss | USA (amerikanske selskaper) |
 | Apple og Google | Distribuerer appen gjennom App Store og Google Play | Etter deres egne vilkår |
 
@@ -109,6 +111,12 @@ Mener du at vi behandler opplysninger i strid med loven, kan du klage til [Datat
 - Vi bruker ikke sporing, analyseverktøy eller informasjonskapsler som følger deg utenfor appen. Denne nettsiden bruker heller ingen informasjonskapsler eller analyseverktøy.
 - Vi lager ikke profiler av deg eller barna dine, og bruker ikke opplysningene til markedsføring.
 - Påminnelser om oppgaver lages på enheten din og sendes ikke via våre servere. Det gjelder også barnas enheter, og du kan velge flere tidspunkter per dag. Påminnelsen kan nevne navnet på oppgaver og vises på låseskjermen, så du kan velge at den bare viser antall. Du kan slå påminnelser av i appen eller i telefonens innstillinger.
+
+**Beskjeder fra familien.** Appen kan sende varsler når noe skjer hos andre i hjemmet: til voksne når et barn spør om lønn eller har gjort en oppgave som venter på godkjenning, og til den som får en ny oppgave eller får ja til et forslag. Varslene sendes fra vår server via Expo til Apple, som leverer dem til enheten. Expo og Apple får enhetens push-token og teksten i varselet. Teksten inneholder fornavnet eller kallenavnet til den det gjelder, også barn, for eksempel «Leah har gjort en oppgave som venter på godkjenning.» Den inneholder aldri oppgavens tittel, beløp, e-postadresse eller navnet på hjemmet. Expo og Apple er amerikanske selskaper, så disse opplysningene kan bli behandlet i USA.
+
+Familieskjermen kan få varsel når et barn har fått en ny oppgave, med barnets fornavn. Skjermen er en felles enhet, så varselet kan leses av alle som ser den. Den får aldri varsler om lønn, forslag eller godkjenning.
+
+Du slår varslene av og på med «Beskjeder fra familien» i Innstillinger, og på familieskjermen under tannhjulet. Vi sletter push-tokenet når du slår av varslene, logger ut, sletter kontoen eller kobler fra enheten, når Expo melder at det ikke lenger virker, og når appen ikke har vært åpnet på enheten på 90 dager. Køen tømmes automatisk etter 7 dager.
 
 ## Endringer og kontakt
 
