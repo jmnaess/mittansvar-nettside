@@ -1,6 +1,6 @@
 # Personvernerklæring
 
-Sist oppdatert: 30. november 2026
+Sist oppdatert: 1. desember 2026
 
 ## Om denne erklæringen
 
@@ -81,7 +81,7 @@ Vi har databehandleravtale med hver leverandør. Vi selger aldri opplysningene d
 
 ## Hvor lenge vi lagrer, og sletting
 
-Vi lagrer opplysningene så lenge du har konto. Du kan slette kontoen selv i appen, under Innstillinger.
+Vi lagrer opplysningene så lenge du har konto. Du kan slette kontoen selv i appen, under Innstillinger, eller be om sletting uten appen på [siden for sletting av konto](slett-konto.html).
 
 - **Du sletter kontoen din og det finnes andre voksne i husstanden:** Kontoen, profilen og profilbildet ditt slettes. Oppgaver barna har gjort, blir stående i husstanden, men uten kobling til deg.
 - **Du er den siste voksne i husstanden:** Hele husstanden slettes, med alle barn, oppgaver, lønn, hjemprofil, beredskapslager og profilbilder.

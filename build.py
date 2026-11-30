@@ -73,7 +73,7 @@ def page(title, body, desc, wide=False):
 {body}
 </main>
 <footer>MittAnsvar er laget av John Martin Næss, som en privat app. Den er ikke tilknyttet noen offentlig etat.<br>
-<a href="mailto:hei@mittansvar.app">hei@mittansvar.app</a> · <a href="personvern.html">Personvern</a> · <a href="support.html">Support</a></footer>
+<a href="mailto:hei@mittansvar.app">hei@mittansvar.app</a> · <a href="personvern.html">Personvern</a> · <a href="vilkar.html">Vilkår</a> · <a href="slett-konto.html">Slett konto</a> · <a href="support.html">Support</a></footer>
 </div>
 </body>
 </html>
@@ -83,12 +83,20 @@ body = markdown.markdown(md, extensions=["tables","toc"])
 body = body.replace("<p>Sist oppdatert:", '<p class="meta">Sist oppdatert:',1)
 (out/"personvern.html").write_text(page("Personvern – MittAnsvar", body, "Hvordan MittAnsvar behandler opplysninger om familien din."))
 
+for name, title, desc in [
+    ("vilkar", "Brukervilkår – MittAnsvar", "Vilkårene for å bruke MittAnsvar."),
+    ("slett-konto", "Slett konto – MittAnsvar", "Slik sletter du kontoen og opplysningene dine i MittAnsvar."),
+]:
+    b = markdown.markdown((src/f"{name}.md").read_text(), extensions=["tables","toc"])
+    b = b.replace("<p>Sist oppdatert:", '<p class="meta">Sist oppdatert:',1)
+    (out/f"{name}.html").write_text(page(title, b, desc))
+
 # Forsiden (index.html) redigeres direkte som egen fil – den bygges ikke her.
 
 support = """<h1>Support</h1>
 <p class="lead">Trenger du hjelp, har du funnet en feil, eller har du et forslag? Skriv til <a href="mailto:hei@mittansvar.app">hei@mittansvar.app</a>. Vi svarer så fort vi kan, vanligvis innen et par dager.</p>
 <h2>Vanlige spørsmål</h2>
-<div class="card"><b>Hvordan sletter jeg kontoen min?</b><br>Åpne appen og gå til <i>Innstillinger</i> → <i>Slett konto</i>. Er du den siste voksne i husstanden, slettes hele husstanden. Les mer i <a href="personvern.html#hvor-lenge-vi-lagrer-og-sletting">personvernerklæringen</a>.</div>
+<div class="card"><b>Hvordan sletter jeg kontoen min?</b><br>Åpne appen og gå til <i>Innstillinger</i> → <i>Slett konto</i>. Er du den siste voksne i husstanden, slettes hele husstanden. Du kan også be om sletting uten appen på <a href="slett-konto.html">siden for sletting av konto</a>. Les mer i <a href="personvern.html#hvor-lenge-vi-lagrer-og-sletting">personvernerklæringen</a>.</div>
 <div class="card"><b>Hvordan kommer barna inn i appen?</b><br>Barna trenger ikke e-post. En voksen legger inn barnet og kobler barnets enhet med en QR-kode eller en kode på 8 tegn.</div>
 <div class="card"><b>Fikk du ikke innloggingskoden?</b><br>Sjekk søppelposten. Koden kommer fra noreply@mittansvar.app.</div>
 <div class="card"><b>Personvern</b><br>Spørsmål om personvern sender du til <a href="mailto:personvern@mittansvar.app">personvern@mittansvar.app</a>.</div>
