@@ -1,6 +1,6 @@
 # Personvernerklæring
 
-Sist oppdatert: 27. november 2026
+Sist oppdatert: 30. november 2026
 
 ## Om denne erklæringen
 
@@ -72,7 +72,8 @@ Alt dere legger inn i appen, også profilbilder, lagres i EU/EØS. Varsler fra f
 | --- | --- | --- |
 | Supabase | Database, innlogging og lagring av profilbilder | Datasenter i Irland (EU) |
 | Resend | Sender innloggingskoder på e-post | Irland (EU) |
-| Expo (650 Industries) | Sender varsler videre til Apple, som leverer dem til enheten | USA |
+| Expo (650 Industries) | Sender varsler videre til Apple eller Google, som leverer dem til enheten | USA |
+| Google (Firebase Cloud Messaging) | Leverer varsler til Android-enheter | USA |
 | ImprovMX og Google (Gmail) | Videresender og lagrer e-post du sender til oss | USA (amerikanske selskaper) |
 | Apple og Google | Distribuerer appen gjennom App Store og Google Play | Etter deres egne vilkår |
 
@@ -112,11 +113,13 @@ Mener du at vi behandler opplysninger i strid med loven, kan du klage til [Datat
 - Vi lager ikke profiler av deg eller barna dine, og bruker ikke opplysningene til markedsføring.
 - Påminnelser om oppgaver lages på enheten din og sendes ikke via våre servere. Det gjelder også barnas enheter, og du kan velge flere tidspunkter per dag. Påminnelsen kan nevne navnet på oppgaver og vises på låseskjermen, så du kan velge at den bare viser antall. Du kan slå påminnelser av i appen eller i telefonens innstillinger.
 
-**Beskjeder fra familien.** Appen kan sende varsler når noe skjer hos andre i hjemmet: til voksne når et barn spør om lønn eller har gjort en oppgave som venter på godkjenning, og til den som får en ny oppgave eller får ja til et forslag. Varslene sendes fra vår server via Expo til Apple, som leverer dem til enheten. Expo og Apple får enhetens push-token og teksten i varselet. Teksten inneholder fornavnet eller kallenavnet til den det gjelder, også barn, for eksempel «Leah har gjort en oppgave som venter på godkjenning.» Den inneholder aldri oppgavens tittel, beløp, e-postadresse eller navnet på hjemmet. Expo og Apple er amerikanske selskaper, så disse opplysningene kan bli behandlet i USA.
+**Beskjeder fra familien.** Appen kan sende varsler når noe skjer hos andre i hjemmet: til voksne når et barn spør om lønn eller har gjort en oppgave som venter på godkjenning, og til den som får en ny oppgave eller får ja til et forslag. Varslene sendes fra vår server via Expo til Apple (iPhone og iPad) eller Google (Android), som leverer dem til enheten. Expo og Apple eller Google får enhetens push-token og teksten i varselet. På Android får Google også en teknisk ID for installasjonen av appen. Teksten inneholder fornavnet eller kallenavnet til den det gjelder, også barn, for eksempel «Leah har gjort en oppgave som venter på godkjenning.» Den inneholder aldri oppgavens tittel, beløp, e-postadresse eller navnet på hjemmet. Expo, Apple og Google er amerikanske selskaper, så disse opplysningene kan bli behandlet i USA.
 
 Familieskjermen kan få varsel når et barn har fått en ny oppgave, med barnets fornavn. Skjermen er en felles enhet, så varselet kan leses av alle som ser den. Den får aldri varsler om lønn, forslag eller godkjenning.
 
 Du slår varslene av og på med «Beskjeder fra familien» i Innstillinger, og på familieskjermen under tannhjulet. Vi sletter push-tokenet når du slår av varslene, logger ut, sletter kontoen eller kobler fra enheten, når Expo melder at det ikke lenger virker, og når appen ikke har vært åpnet på enheten på 90 dager. Køen tømmes automatisk etter 7 dager.
+
+**QR-skanning på Android.** Når du skanner en QR-kode i Android-appen, tolkes bildet på telefonen og sendes ikke ut. Skanneren bruker Googles ML Kit. Google oppgir at biblioteket samler tekniske bruksdata om seg selv, som enhetsmodell, ytelse og feil.
 
 ## Endringer og kontakt
 
