@@ -88,7 +88,7 @@ Vi lagrer opplysningene så lenge du har konto. Du kan slette kontoen selv i app
 - **En voksen fjerner et barn:** Barnets profil, profilbilde, oppgaver og lønnshistorikk slettes.
 - **Du forlater husstanden, eller en annen voksen fjerner deg:** Medlemskapet ditt, dine egne avkrysninger og profilbildet ditt slettes. Kontoen din består til du sletter den. Oppgaver som sto på deg, blir felles. Det barna har gjort, lønn og utbetalinger blir stående i husstanden uten kobling til deg. Blir du fjernet, lagrer vi navnet på hjemmet til du har sett beskjeden om det. Alle voksne i en husstand kan fjerne hverandre.
 - **Spørsmål om lønn:** Spørsmål som er godkjent eller avslått, slettes automatisk etter 30 dager. Et spørsmål barnet trekker tilbake før det er besvart, slettes med en gang. Ekstra lønn og oppgaver barnet har lagt inn, ligger i historikken til en voksen fjerner dem, eller til barnet eller husstanden slettes.
-- **Sikkerhetskopier:** Slettede opplysninger kan finnes i sikkerhetskopier i opptil 7 dager før de forsvinner helt.
+- **Sikkerhetskopier:** Slettede opplysninger kan finnes i sikkerhetskopier i opptil 35 dager før de forsvinner helt.
 
 Om du har prøveperiode eller abonnement, endrer ikke dette noe. Når sikkerhetskopiene er utløpt, finnes ingen av opplysningene dine hos oss.
 
