@@ -117,7 +117,7 @@ footer{margin:48px 0 32px;padding-top:16px;border-top:1px solid var(--border);co
  .slot-h1{font-size:30px;margin:0 0 6px}
  .lead{font-size:15px;line-height:1.4;margin:0 0 10px;max-width:44ch}
  .phone{zoom:.7;left:auto;right:34px;margin-left:0}
- .pal{width:118px;height:118px;left:auto;right:176px}
+ .pal{width:118px;height:118px;left:auto;right:calc(max(0px,(100% - 980px)/2) + 176px)}
 }
 </style>
 </head>
@@ -183,7 +183,7 @@ footer{margin:48px 0 32px;padding-top:16px;border-top:1px solid var(--border);co
   flyH1.style.width=W+'px';flyH1.style.fontSize=(fs*hs)+'px';
   // Mobil: ikon og overskrift midt i det synlige vinduet (innerHeight, ikke 100lvh som er høyere enn det man ser i Safari).
   var vh=Math.min(sh,window.innerHeight),blk=s+28+flyH1.offsetHeight;
-  end.foxStart={x:(vw-s)/2,y:vw<760?Math.max(72,(vh-blk)*0.46):sh*0.16};
+  end.foxStart={x:(vw-s)/2,y:Math.max(72,(vh-blk)*(vw<760?0.46:0.42))}; // gruppen står litt over midten (ca. 45 % ned), aldri under topplinja
   end.fk=Math.max(vw/(vw-2*M-17),sh/(sh-2*M-17)); // rammen starter så stor at hjørnene er utenfor skjermen
   end.h1Start={x:(vw-W)/2-M,y:end.foxStart.y-M+s+28};
   // Finn linjene, så hver linje kan gli fra midtstilt til venstrestilt (i stedet for å hoppe).
