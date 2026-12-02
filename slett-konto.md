@@ -22,6 +22,20 @@ Denne siden gjelder appen **MittAnsvar** fra **John Martin Næss**.
 
 **Barn** har ikke egen konto. En voksen sletter barnets opplysninger ved å fjerne barnet i appen. Da slettes barnets profil, profilbilde, oppgaver og lønnshistorikk. Den voksne kan også be om det på e-post som beskrevet over.
 
+## Slette noe uten å slette kontoen
+
+Du trenger ikke slette kontoen for å fjerne deler av opplysningene. En voksen kan gjøre dette i appen:
+
+- **Fjerne et barn:** Åpne barnet under Husstand og fjern det. Barnets profil, profilbilde, oppgaver og lønnshistorikk slettes.
+- **Fjerne profilbildet ditt:** Åpne profilen din og fjern bildet. Figuren vises i stedet.
+- **Fjerne koden for voksenmodus:** Koden slettes når du fjerner den i appen.
+- **Forlate husstanden:** Gjøres i Innstillinger. Kontoen din består til du sletter den.
+- **Koble fra en enhet eller familieskjerm:** Gjøres under Husstand, eller på selve familieskjermen.
+
+Hva som slettes og hva som blir stående i hvert tilfelle, står under [Hvor lenge vi lagrer, og sletting](personvern.html#hvor-lenge-vi-lagrer-og-sletting) i personvernerklæringen.
+
+Er det noe du vil ha slettet som du ikke får fjernet i appen? Skriv til [support@mittansvar.app](mailto:support@mittansvar.app).
+
 ## Hva som tas vare på, og hvor lenge
 
 - **Sikkerhetskopier:** Slettede opplysninger kan finnes i sikkerhetskopier en kort periode før de forsvinner helt. Hvor lenge står i [personvernerklæringen](personvern.html#hvor-lenge-vi-lagrer-og-sletting).
