@@ -9,8 +9,8 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/fredoka-600.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root{--bg:#FFFDF7;--surface:#FFFFFF;--surface-muted:#FAF6EF;--text:#2B2118;--muted:#6B5E52;--border:#F1EBE1;--border-strong:#E4DCCF;--primary:#0E6E6E;--primary-pressed:#0A5252;--on-primary:#FFFFFF;--primary-soft:#E3F3F1;--sun-soft:#FFF4D1}
-@media (prefers-color-scheme:dark){:root{--bg:#1C1712;--surface:#28211A;--surface-muted:#322A21;--text:#F5EDE1;--muted:#BFB1A0;--border:#3A3128;--border-strong:#4D4236;--primary:#5CBDB6;--primary-pressed:#4AA59F;--on-primary:#14201F;--primary-soft:#173230;--sun-soft:#3A2F14}}
+:root{--bg:#FFFDF7;--surface:#FFFFFF;--surface-muted:#FAF6EF;--text:#2B2118;--muted:#6B5E52;--border:#F1EBE1;--border-strong:#E4DCCF;--primary:#0E6E6E;--primary-pressed:#0A5252;--on-primary:#FFFFFF;--primary-soft:#E3F3F1;--sun-soft:#FFF4D1;--shadow:0 2px 10px rgba(43,33,24,.07)}
+@media (prefers-color-scheme:dark){:root{--bg:#1C1712;--surface:#28211A;--surface-muted:#322A21;--text:#F5EDE1;--muted:#BFB1A0;--border:#3A3128;--border-strong:#4D4236;--primary:#5CBDB6;--primary-pressed:#4AA59F;--on-primary:#14201F;--primary-soft:#173230;--sun-soft:#3A2F14;--shadow:0 2px 10px rgba(0,0,0,.35)}}
 :root{--font-heading:Fredoka,Nunito,system-ui,sans-serif;--font-body:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 var(--font-body)}
@@ -112,7 +112,7 @@ header.top .ico{display:block;border-radius:9px;opacity:0}
 /* Etter scenen */
 .tiles{display:grid;grid-template-columns:1fr;gap:12px;margin:32px 0}
 @media (min-width:760px){.tiles{grid-template-columns:repeat(2,1fr)}}
-.tile{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:20px}
+.tile{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
 .tile .ic{width:44px;height:44px;border-radius:12px;background:var(--surface-muted);color:var(--muted);display:flex;align-items:center;justify-content:center;margin-bottom:12px}
 .tile b{display:block;font-size:18px;margin-bottom:4px}
 .tile span{color:var(--muted);font-size:15px}
