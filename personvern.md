@@ -68,7 +68,7 @@ Ingen utenfor husstanden ser opplysningene deres. Tilgangen styres i databasen, 
 
 ## Hvor opplysningene lagres
 
-Alt dere legger inn i appen, også profilbilder, lagres i EU/EØS. Varsler fra familien er et unntak, se «Reklame, sporing og varsler». Vi bruker disse leverandørene (databehandlere), som bare behandler opplysningene på våre vegne:
+Alt dere legger inn i appen, også profilbilder, lagres i EU/EØS. Varsler fra familien er et unntak, se «Reklame, sporing og varsler». Vi bruker disse leverandørene:
 
 | Leverandør | Hva | Hvor |
 | --- | --- | --- |
@@ -78,10 +78,10 @@ Alt dere legger inn i appen, også profilbilder, lagres i EU/EØS. Varsler fra f
 | Google (Firebase Cloud Messaging) | Leverer varsler til Android-enheter | USA |
 | ImprovMX og Google (Gmail) | Videresender og lagrer e-post du sender til oss | USA (amerikanske selskaper) |
 | Cloudflare | Leverer nettutgaven av familieskjermen (skjerm.mittansvar.app). Ser IP-adresse og tekniske opplysninger om forespørselen, ikke det dere har lagt inn | Cloudflares globale nettverk (amerikansk selskap) |
-| GitHub | Leverer denne nettsiden (mittansvar.app). Lagrer IP-adressen til besøkende av sikkerhetshensyn | Amerikansk selskap |
+| GitHub | Leverer denne nettsiden (mittansvar.app). Lagrer IP-adressen til besøkende av sikkerhetshensyn | Etter deres egne vilkår (amerikansk selskap) |
 | Apple og Google | Distribuerer appen gjennom App Store og Google Play | Etter deres egne vilkår |
 
-Vi har databehandleravtale med hver leverandør. Vi selger aldri opplysningene dine og deler dem ikke med noen andre, med mindre loven krever det.
+Vi har databehandleravtale med Supabase, Resend og Cloudflare. De andre leverandørene behandler opplysninger etter sine egne vilkår. Vi selger aldri opplysningene dine og deler dem ikke med noen andre, med mindre loven krever det.
 
 ## Hvor lenge vi lagrer, og sletting
 
