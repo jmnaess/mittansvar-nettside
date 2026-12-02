@@ -37,6 +37,12 @@ header.top .ico{display:block;border-radius:9px;opacity:0}
 .fly-h1{margin:0;font-weight:800;letter-spacing:-.5px;line-height:1.05;text-wrap:balance}
 .fly-h1 em,.slot-h1 em{font-style:normal;color:var(--primary);white-space:nowrap}
 .fade{will-change:opacity,transform}
+.also{font-size:15px;line-height:1.45;color:var(--muted);margin:12px 0 0;max-width:36ch}
+/* Rammen rundt kortet: skaleres inn med transform (ingen ny opptegning per bilde, i motsetning til clip-path). */
+.frame{position:absolute;inset:-300px;border:316px solid var(--bg);border-radius:344px;pointer-events:none;will-change:transform}
+.fly-h1 .w{will-change:transform}
+@media (max-width:759px) and (max-height:739px){.also{display:none}}
+@media (max-width:379px){.final .badge{font-size:12px;padding:7px 11px;letter-spacing:-.1px}}
 /* Beveren (fra ikonet, uten flaten) står bak venstre kant av telefonen */
 .pal{position:absolute;bottom:0;left:-18px;width:150px;height:150px;z-index:0;pointer-events:none;will-change:transform}
 /* Blunk som i appen (wink): venstre øye åpnes et øyeblikk. Starter når beveren står på plass. */
@@ -91,6 +97,7 @@ header.top .ico{display:block;border-radius:9px;opacity:0}
  .slot-h1{font-size:34px;margin:0 0 8px}
  .lead{font-size:16px;line-height:1.45;margin:0 0 12px;max-width:none}
  .badge{padding:7px 14px;font-size:13px}
+ .also{font-size:14px;margin:8px 0 0}
  .phone{position:absolute;left:50%;bottom:0;margin-left:-88px;width:240px;padding:10px 10px 0;border-radius:34px 34px 0 0}
  .screen{width:220px;height:310px;border-radius:26px 26px 0 0;--k:.5641}
 }
@@ -117,7 +124,7 @@ footer{margin:48px 0 32px;padding-top:16px;border-top:1px solid var(--border);co
 .static .bg{display:none}
 .static header.top .name,.static header.top .ico{opacity:1}
 .static .fly-fox{display:none}
-.static .hint{display:none}
+.static .hint,.static .frame{display:none}
 </style>
 </head>
 <body>
@@ -126,6 +133,7 @@ footer{margin:48px 0 32px;padding-top:16px;border-top:1px solid var(--border);co
 <section class="scene" id="scene">
  <div class="stage" id="stage">
   <div class="bg" id="bg"></div>
+  <div class="frame" id="frame"></div>
   <div class="fly fly-fox" id="flyFox"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 100 100" role="img" aria-label="MittAnsvar-beveren"><rect width="100" height="100" fill="#0E6E6E"/><g transform="translate(50 52) scale(1.22) translate(-50 -48)"><path d="M64 104 L72 80 L80 72 L88 77 L89 92 L83 106 L70 112 Z" fill="#9A5F38"/><path d="M75 82 L87 88 M73 90 L86 96 M71 98 L83 104 M81 74 L76 100 M86 80 L81 104" fill="none" stroke="#C08A5C" stroke-width="0.9" stroke-linecap="round"/><path d="M34.4 63 L50 65 L65.6 63 L69.8 72.5 L73 110 L27 110 L30.2 72.5 Z" fill="#B5683A"/><path d="M42 67 L58 67 L60 110 L40 110 Z" fill="#F0D2A8"/><path d="M38.6 63 L43.4 63.6 L51.6 72.5 L46.6 72.5 Z" fill="#0A5252"/><path d="M61.4 63 L56.6 63.6 L48.4 72.5 L53.4 72.5 Z" fill="#073E3E"/><circle cx="50" cy="78.5" r="7.6" fill="#F7C843"/><circle cx="50" cy="78.5" r="6.1" fill="#E8A60F"/><path d="M46.6 78.5 L49 80.9 L53.6 76.3" fill="none" stroke="#12403F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="29" cy="33" r="4.6" fill="#B5683A"/><circle cx="29" cy="33" r="2.3" fill="#8A4A26"/><circle cx="71" cy="33" r="4.6" fill="#B5683A"/><circle cx="71" cy="33" r="2.3" fill="#8A4A26"/><path d="M34 27 L44 23 Q50 22 56 23 L66 27 L74 38 L79 50 L74 60 L62 65 L50 66 L38 65 L26 60 L21 50 L26 38 Z" fill="#B5683A"/><circle cx="31.5" cy="51" r="3" fill="#E8876A" opacity="0.5"/><circle cx="68.5" cy="51" r="3" fill="#E8876A" opacity="0.5"/><path d="M46.8 55 L53.2 55 L53.2 59.6 Q53.2 60.8 52 60.8 L48 60.8 Q46.8 60.8 46.8 59.6 Z" fill="#FFFFFF"/><path d="M50 56 L50 60.8" stroke="#DCC6A6" stroke-width="0.7"/><path d="M37 51 L44 46.5 L56 46.5 L63 51 L61.5 56 L55.5 58.2 L50 56.4 L44.5 58.2 L38.5 56 Z" fill="#F0D2A8"/><path d="M50 51.3 L50 56.4" stroke="#12403F" stroke-width="1.1" stroke-linecap="round"/><path d="M36 42 Q38.5 37.4 41 42" fill="none" stroke="#12403F" stroke-width="1.9" stroke-linecap="round"/><path d="M59 42 Q61.5 37.4 64 42" fill="none" stroke="#12403F" stroke-width="1.9" stroke-linecap="round"/><path d="M45.5 47.5 L54.5 47.5 L52.3 51.3 L47.7 51.3 Z" fill="#12403F" stroke="#12403F" stroke-width="1.2" stroke-linejoin="round"/></g></svg></div>
   <div class="card" id="card">
    <svg class="pal" id="pal" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true"><g transform="translate(50 52) scale(1.22) translate(-50 -48)"><path d="M64 104 L72 80 L80 72 L88 77 L89 92 L83 106 L70 112 Z" fill="#9A5F38"/><path d="M75 82 L87 88 M73 90 L86 96 M71 98 L83 104 M81 74 L76 100 M86 80 L81 104" fill="none" stroke="#C08A5C" stroke-width="0.9" stroke-linecap="round"/><path d="M34.4 63 L50 65 L65.6 63 L69.8 72.5 L73 110 L27 110 L30.2 72.5 Z" fill="#B5683A"/><path d="M42 67 L58 67 L60 110 L40 110 Z" fill="#F0D2A8"/><path d="M38.6 63 L43.4 63.6 L51.6 72.5 L46.6 72.5 Z" fill="#0A5252"/><path d="M61.4 63 L56.6 63.6 L48.4 72.5 L53.4 72.5 Z" fill="#073E3E"/><circle cx="50" cy="78.5" r="7.6" fill="#F7C843"/><circle cx="50" cy="78.5" r="6.1" fill="#E8A60F"/><path d="M46.6 78.5 L49 80.9 L53.6 76.3" fill="none" stroke="#12403F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="29" cy="33" r="4.6" fill="#B5683A"/><circle cx="29" cy="33" r="2.3" fill="#8A4A26"/><circle cx="71" cy="33" r="4.6" fill="#B5683A"/><circle cx="71" cy="33" r="2.3" fill="#8A4A26"/><path d="M34 27 L44 23 Q50 22 56 23 L66 27 L74 38 L79 50 L74 60 L62 65 L50 66 L38 65 L26 60 L21 50 L26 38 Z" fill="#B5683A"/><circle cx="31.5" cy="51" r="3" fill="#E8876A" opacity="0.5"/><circle cx="68.5" cy="51" r="3" fill="#E8876A" opacity="0.5"/><path d="M46.8 55 L53.2 55 L53.2 59.6 Q53.2 60.8 52 60.8 L48 60.8 Q46.8 60.8 46.8 59.6 Z" fill="#FFFFFF"/><path d="M50 56 L50 60.8" stroke="#DCC6A6" stroke-width="0.7"/><path d="M37 51 L44 46.5 L56 46.5 L63 51 L61.5 56 L55.5 58.2 L50 56.4 L44.5 58.2 L38.5 56 Z" fill="#F0D2A8"/><path d="M50 51.3 L50 56.4" stroke="#12403F" stroke-width="1.1" stroke-linecap="round"/><path class="ea" d="M36 42 Q38.5 37.4 41 42" fill="none" stroke="#12403F" stroke-width="1.9" stroke-linecap="round"/><circle class="ed" cx="38.5" cy="41" r="2.8" fill="#12403F"/><path d="M59 42 Q61.5 37.4 64 42" fill="none" stroke="#12403F" stroke-width="1.9" stroke-linecap="round"/><path d="M45.5 47.5 L54.5 47.5 L52.3 51.3 L47.7 51.3 Z" fill="#12403F" stroke="#12403F" stroke-width="1.2" stroke-linejoin="round"/></g></svg>
@@ -134,7 +142,8 @@ footer{margin:48px 0 32px;padding-top:16px;border-top:1px solid var(--border);co
      <h1 class="slot-h1 round" id="slotH1">Hva er <em>mitt ansvar</em> <span style="white-space:nowrap">i dag?</span></h1>
      <div class="fade" id="rest">
       <p class="lead">Barna lærer å ta ansvar. De voksne får hjelp til å huske – fra dagens oppgaver til vedlikeholdet av hus, hytte og bil.</p>
-      <span class="badge">Kommer snart til iPhone og iPad</span>
+      <span class="badge">Kommer snart til iPhone, iPad og Android</span>
+      <p class="also">Familieskjerm på veggen: åpne skjerm.mittansvar.app på et nettbrett eller en skjerm, og koble til med en kode fra appen.</p>
      </div>
     </div>
     <div class="phone" id="phone"><div class="screen" aria-hidden="true"><div class="app">
@@ -166,16 +175,16 @@ footer{margin:48px 0 32px;padding-top:16px;border-top:1px solid var(--border);co
 
 <script>
 (function(){var d=new Date(),w=['Søndag','Mandag','Tirsdag','Onsdag','Torsdag','Fredag','Lørdag'],m=['januar','februar','mars','april','mai','juni','juli','august','september','oktober','november','desember'];
-document.getElementById('appDate').textContent=w[d.getDay()]+' '+d.getDate()+'. '+m[d.getMonth()];})();
+var t=w[d.getDay()]+' '+d.getDate()+'. '+m[d.getMonth()];document.getElementById('appDate').textContent=t;})();
 </script>
 <script>
 (function(){
  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
  var $=function(id){return document.getElementById(id)};
- var top=document.querySelector('header.top'),brand=top.querySelector('.name'),scene=$('scene'),stage=$('stage'),bg=$('bg'),card=$('card'),ico=$('ico'),pal=$('pal'),slotH1=$('slotH1'),flyFox=$('flyFox'),flyH1=$('flyH1'),rest=$('rest'),phone=$('phone'),hint=$('hint');
+ var top=document.querySelector('header.top'),brand=top.querySelector('.name'),scene=$('scene'),stage=$('stage'),frame=$('frame'),card=$('card'),ico=$('ico'),pal=$('pal'),slotH1=$('slotH1'),flyFox=$('flyFox'),flyH1=$('flyH1'),rest=$('rest'),phone=$('phone'),hint=$('hint');
  if(reduce){document.documentElement.classList.add('static');slotH1.style.visibility='visible';flyH1.style.display='none';return;}
- // Kortet ligger fast i sluttposisjonen. Bare den gule bakgrunnen (clip-path) og transform/opacity endres mens man scroller – ingen ny layout per bilde.
- var M=16,R=28,end={},words=[],W,vw,sh,sceneTop,total,pending=false,solid=null;
+ // Kortet ligger fast i sluttposisjonen. Bare transform og opacity endres mens man scroller – ingen ny layout per bilde.
+ var M=16,end={},words=[],W,vw,sh,sceneTop,total,pending=false,solid=null;
  function rel(el){var r=el.getBoundingClientRect(),c=card.getBoundingClientRect();return{x:r.left-c.left,y:r.top-c.top,w:r.width,h:r.height}}
  function measure(){
   vw=window.innerWidth;sh=stage.offsetHeight; // 100lvh: endres ikke når adresselinjen i Safari skjules/vises
@@ -186,9 +195,12 @@ document.getElementById('appDate').textContent=w[d.getDay()]+' '+d.getDate()+'. 
   // Ikonet og overskriften tegnes i startstørrelse og skaleres NED – skarpt, og uten ny opptegning per bilde.
   var s=Math.min(vw*0.42,sh*0.34,260);
   end.fs=s;flyFox.style.width=flyFox.style.height=s+'px';flyFox.style.borderRadius=(9*s/end.fox.w)+'px';
-  end.foxStart={x:(vw-s)/2,y:sh*0.16};
   var hs=Math.min(1.35,(vw*0.9)/end.h1.w);end.hs=hs;W=end.h1.w*hs;
   flyH1.style.width=W+'px';flyH1.style.fontSize=(fs*hs)+'px';
+  // Mobil: ikon og overskrift midt i det synlige vinduet (innerHeight, ikke 100lvh som er høyere enn det man ser i Safari).
+  var vh=Math.min(sh,window.innerHeight),blk=s+28+flyH1.offsetHeight;
+  end.foxStart={x:(vw-s)/2,y:vw<760?Math.max(72,(vh-blk)*0.46):sh*0.16};
+  end.fk=Math.max(vw/(vw-2*M-17),sh/(sh-2*M-17)); // rammen starter så stor at hjørnene er utenfor skjermen
   end.h1Start={x:(vw-W)/2-M,y:end.foxStart.y-M+s+28};
   // Finn linjene, så hver linje kan gli fra midtstilt til venstrestilt (i stedet for å hoppe).
   var ws=[].slice.call(flyH1.querySelectorAll('.w')),lines=[];
@@ -204,7 +216,7 @@ document.getElementById('appDate').textContent=w[d.getDay()]+' '+d.getDate()+'. 
   pending=false;
   var y=window.scrollY-sceneTop,p=clamp(y/total);
   var a=ease(Math.min(1,p/0.7));
-  var m=lerp(0,M,a);bg.style.clipPath='inset('+m+'px round '+lerp(0,R,a)+'px)';
+  frame.style.transform='scale('+lerp(end.fk,1,a)+')';
   var fk=lerp(1,end.fox.w/end.fs,a);
   flyFox.style.transform='translate3d('+lerp(end.foxStart.x,end.fox.x,a)+'px,'+lerp(end.foxStart.y,end.fox.y,a)+'px,0) scale('+fk+')';
   var hk=lerp(1,1/end.hs,a);
