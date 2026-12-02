@@ -1,6 +1,6 @@
 # Personvernerklæring
 
-Sist oppdatert: 1. desember 2026
+Sist oppdatert: 2. desember 2026
 
 ## Om denne erklæringen
 
@@ -64,6 +64,8 @@ Ingen utenfor husstanden ser opplysningene deres. Tilgangen styres i databasen, 
 
 **Familieskjerm.** En voksen kan koble en felles skjerm, for eksempel et nettbrett på kjøkkenet, til husstanden på samme måte som barnas enheter. Skjermen viser dagens oppgaver for alle, og for hver person hva som kommer de neste dagene og hva som er gjort de siste tre dagene, med beløp per oppgave. Skjermen viser også barnas fødselsår, hvis det er lagt inn, og tilpasser visningen og feiringen etter alder. Den viser ikke saldo, utbetalinger, hjemprofil eller beredskapslager. Alle som står ved skjermen, kan krysse av oppgaver. Når et barn er valgt på skjermen, kan den som står der også legge inn en oppgave eller spørre om lønn på barnets vegne. Vi lagrer at det kom fra familieskjermen, og de voksne ser det. Skjermen leser ikke barnas spørsmål om lønn. Skjermen kan kobles fra både på selve skjermen og fra en voksens mobil.
 
+**Familieskjerm i nettleser.** Familieskjermen kan også åpnes i en nettleser på [skjerm.mittansvar.app](https://skjerm.mittansvar.app), for eksempel på en skjerm på veggen. Den kobles til med en kode fra en voksen, på samme måte som i appen, og viser og gjør det samme. Uten kode viser adressen ingenting om noen husstand. Innloggingen til skjermen og innstillingene for den lagres i nettleserens lager på den enheten. Den som har tilgang til nettleseren på enheten, kan derfor bruke skjermen til en voksen kobler den fra. Innloggingen fjernes når skjermen kobles fra, og alt fjernes når nettleserdata slettes. Nettutgaven leveres av Cloudflare, som ser IP-adressen og tekniske opplysninger om forespørselen når siden lastes. Det dere har lagt inn i appen, hentes rett fra Supabase og går ikke via Cloudflare.
+
 ## Hvor opplysningene lagres
 
 Alt dere legger inn i appen, også profilbilder, lagres i EU/EØS. Varsler fra familien er et unntak, se «Reklame, sporing og varsler». Vi bruker disse leverandørene (databehandlere), som bare behandler opplysningene på våre vegne:
@@ -75,6 +77,8 @@ Alt dere legger inn i appen, også profilbilder, lagres i EU/EØS. Varsler fra f
 | Expo (650 Industries) | Sender varsler videre til Apple eller Google, som leverer dem til enheten | USA |
 | Google (Firebase Cloud Messaging) | Leverer varsler til Android-enheter | USA |
 | ImprovMX og Google (Gmail) | Videresender og lagrer e-post du sender til oss | USA (amerikanske selskaper) |
+| Cloudflare | Leverer nettutgaven av familieskjermen (skjerm.mittansvar.app). Ser IP-adresse og tekniske opplysninger om forespørselen, ikke det dere har lagt inn | Cloudflares globale nettverk (amerikansk selskap) |
+| GitHub | Leverer denne nettsiden (mittansvar.app). Lagrer IP-adressen til besøkende av sikkerhetshensyn | Amerikansk selskap |
 | Apple og Google | Distribuerer appen gjennom App Store og Google Play | Etter deres egne vilkår |
 
 Vi har databehandleravtale med hver leverandør. Vi selger aldri opplysningene dine og deler dem ikke med noen andre, med mindre loven krever det.
