@@ -24,13 +24,14 @@ Denne siden gjelder appen **MittAnsvar** fra **John Martin Næss**.
 
 ## Slette noe uten å slette kontoen
 
-Du trenger ikke slette kontoen for å fjerne deler av opplysningene. En voksen kan gjøre dette i appen:
+Du trenger ikke slette kontoen for å fjerne deler av opplysningene. En voksen kan gjøre dette i appen. Du må bekrefte hver handling i et eget steg.
 
-- **Fjerne et barn:** Åpne barnet under Husstand og fjern det. Barnets profil, profilbilde, oppgaver og lønnshistorikk slettes.
-- **Fjerne profilbildet ditt:** Åpne profilen din og fjern bildet. Figuren vises i stedet.
-- **Fjerne koden for voksenmodus:** Koden slettes når du fjerner den i appen.
-- **Forlate husstanden:** Gjøres i Innstillinger. Kontoen din består til du sletter den.
-- **Koble fra en enhet eller familieskjerm:** Gjøres under Husstand, eller på selve familieskjermen.
+- **Fjerne et barn:** Husstand → barnets navn → «Endre navn og profil» → «Slett barn». Barnets profil, profilbilde, oppgaver og lønnshistorikk slettes.
+- **Fjerne profilbildet ditt:** Husstand → navnet ditt (eller Innstillinger → «Din profil») → «Fjern bildet». Figuren vises i stedet.
+- **Fjerne koden for voksenmodus:** Husstand → Familieskjerm → «Kode for voksenmodus» → «Fjern kode».
+- **Forlate husstanden:** Innstillinger → Konto → «Forlat husstand». Kontoen din består til du sletter den. Er du den eneste voksne, kan du ikke forlate husstanden. Da må du invitere en annen voksen først, eller slette kontoen og husstanden.
+- **Koble fra et barns enhet:** Husstand → barnets navn → «Egen enhet» → «Koble fra».
+- **Koble fra en familieskjerm:** Husstand → Familieskjerm → «Koble fra» ved skjermen. Du kan også gjøre det på selve skjermen: tannhjulet → «Koble fra denne skjermen».
 
 Hva som slettes og hva som blir stående i hvert tilfelle, står under [Hvor lenge vi lagrer, og sletting](personvern.html#hvor-lenge-vi-lagrer-og-sletting) i personvernerklæringen.
 
