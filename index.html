@@ -183,6 +183,7 @@ footer{margin:48px 0 32px;padding-top:16px;border-top:1px solid var(--border);co
   flyH1.style.width=W+'px';flyH1.style.fontSize=(fs*hs)+'px';
   // Mobil: ikon og overskrift midt i det synlige vinduet (innerHeight, ikke 100lvh som er høyere enn det man ser i Safari).
   var vh=Math.min(sh,window.innerHeight),blk=s+28+flyH1.offsetHeight;
+  hint.style.bottom=(sh-vh+28)+'px'; // «Bla ned» rett over nedre kant av det synlige vinduet, ikke bak adresselinja og fanene i Safari
   end.foxStart={x:(vw-s)/2,y:Math.max(72,(vh-blk)*(vw<760?0.46:0.42))}; // gruppen står litt over midten (ca. 45 % ned), aldri under topplinja
   end.fk=Math.max(vw/(vw-2*M-17),sh/(sh-2*M-17)); // rammen starter så stor at hjørnene er utenfor skjermen
   end.h1Start={x:(vw-W)/2-M,y:end.foxStart.y-M+s+28};
