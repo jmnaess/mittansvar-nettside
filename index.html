@@ -8,8 +8,8 @@
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
-:root{--bg:#FFFDF7;--surface:#FFFFFF;--text:#2B2118;--muted:#6B5E52;--border:#F1EBE1;--primary:#0E6E6E;--tint:#E3F3F1;--hero:#FFF4D1}
-@media (prefers-color-scheme:dark){:root{--bg:#1C1712;--surface:#28211A;--text:#F4EDE3;--muted:#B8AB9C;--border:#3A3128;--primary:#5CBDB6;--tint:#173230;--hero:#2E261C}}
+:root{--bg:#FFFDF7;--surface:#FFFFFF;--surface-muted:#FAF6EF;--text:#2B2118;--muted:#6B5E52;--border:#F1EBE1;--border-strong:#E4DCCF;--primary:#0E6E6E;--primary-pressed:#0A5252;--on-primary:#FFFFFF;--primary-soft:#E3F3F1;--sun-soft:#FFF4D1}
+@media (prefers-color-scheme:dark){:root{--bg:#1C1712;--surface:#28211A;--surface-muted:#322A21;--text:#F5EDE1;--muted:#BFB1A0;--border:#3A3128;--border-strong:#4D4236;--primary:#5CBDB6;--primary-pressed:#4AA59F;--on-primary:#14201F;--primary-soft:#173230;--sun-soft:#3A2F14}}
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 a{color:var(--primary)}
@@ -23,7 +23,7 @@ header.top .ico{display:block;border-radius:9px;opacity:0}
 /* Scroll-scene */
 .scene{height:220vh;position:relative}
 .stage{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden}
-.bg{position:absolute;inset:0;background:var(--hero)}
+.bg{position:absolute;inset:0;background:var(--sun-soft)}
 .card{position:absolute;inset:16px;border-radius:28px;overflow:hidden}
 .final{position:absolute;inset:0;z-index:1;display:grid;grid-template-columns:1fr;align-content:start;gap:24px;padding:96px 28px 0}
 @media (min-width:760px){.final{grid-template-columns:1.4fr 1fr;align-content:center;padding:0 56px;max-width:980px;margin:0 auto}}
@@ -109,7 +109,7 @@ header.top .ico{display:block;border-radius:9px;opacity:0}
 .tiles{display:grid;grid-template-columns:1fr;gap:12px;margin:32px 0}
 @media (min-width:760px){.tiles{grid-template-columns:repeat(2,1fr)}}
 .tile{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:20px}
-.tile .ic{width:44px;height:44px;border-radius:12px;background:var(--tint);color:var(--primary);display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.tile .ic{width:44px;height:44px;border-radius:12px;background:var(--primary-soft);color:var(--primary);display:flex;align-items:center;justify-content:center;margin-bottom:12px}
 .tile b{display:block;font-size:18px;margin-bottom:4px}
 .tile span{color:var(--muted);font-size:15px}
 .cta{text-align:center;margin:40px 0 8px}
@@ -120,7 +120,7 @@ footer{margin:48px 0 32px;padding-top:16px;border-top:1px solid var(--border);co
 /* Redusert bevegelse / uten JS: vis slutt-tilstanden */
 .static .scene{height:auto}
 .static .stage{position:relative;height:auto;min-height:640px}
-.static .card{position:relative;inset:auto;margin:72px 16px 0;min-height:600px;background:var(--hero)}
+.static .card{position:relative;inset:auto;margin:72px 16px 0;min-height:600px;background:var(--sun-soft)}
 .static .bg{display:none}
 .static header.top .name,.static header.top .ico{opacity:1}
 .static .fly-fox{display:none}
