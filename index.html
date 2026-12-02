@@ -7,17 +7,19 @@
 <meta name="description" content="Hva er mitt ansvar i dag? Oppgaver, ukepenger og vedlikehold av hjemmet for hele familien.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/fredoka-600.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 :root{--bg:#FFFDF7;--surface:#FFFFFF;--surface-muted:#FAF6EF;--text:#2B2118;--muted:#6B5E52;--border:#F1EBE1;--border-strong:#E4DCCF;--primary:#0E6E6E;--primary-pressed:#0A5252;--on-primary:#FFFFFF;--primary-soft:#E3F3F1;--sun-soft:#FFF4D1}
 @media (prefers-color-scheme:dark){:root{--bg:#1C1712;--surface:#28211A;--surface-muted:#322A21;--text:#F5EDE1;--muted:#BFB1A0;--border:#3A3128;--border-strong:#4D4236;--primary:#5CBDB6;--primary-pressed:#4AA59F;--on-primary:#14201F;--primary-soft:#173230;--sun-soft:#3A2F14}}
+:root{--font-heading:Fredoka,Nunito,system-ui,sans-serif;--font-body:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box}
-html,body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+html,body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 var(--font-body)}
 a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}
 a:hover{color:var(--text)}
-.round{font-family:ui-rounded,"SF Pro Rounded",-apple-system,system-ui,sans-serif}
+.round{font-family:var(--font-heading);font-weight:600}
 .wrap{max-width:980px;margin:0 auto;padding:0 20px}
 header.top{transition:background .2s;position:fixed;inset:0 0 auto 0;z-index:10;display:flex;align-items:center;gap:10px;padding:18px 30px;font-size:15px}
-header.top .name{font-weight:800;font-size:18px;color:var(--text);text-decoration:none;opacity:0}
+header.top .name{font-weight:600;font-size:18px;color:var(--text);text-decoration:none;opacity:0}
 header.top.solid{background:var(--bg);border-bottom:1px solid var(--border)}
 header.top nav{margin-left:auto;display:flex;gap:16px}
 header.top .ico{display:block;border-radius:9px;opacity:0}
@@ -28,14 +30,14 @@ header.top .ico{display:block;border-radius:9px;opacity:0}
 .card{position:absolute;inset:16px;border-radius:28px;overflow:hidden}
 .final{position:absolute;inset:0;z-index:1;display:grid;grid-template-columns:1fr;align-content:start;gap:24px;padding:96px 28px 0}
 @media (min-width:760px){.final{grid-template-columns:1.4fr 1fr;align-content:center;padding:0 56px;max-width:980px;margin:0 auto}}
-.slot-h1{font-size:44px;line-height:1.05;margin:0 0 12px;letter-spacing:-.5px;font-weight:800;visibility:hidden;text-wrap:balance}
+.slot-h1{font-size:44px;line-height:1.05;margin:0 0 12px;font-weight:600;visibility:hidden;text-wrap:balance}
 @media (min-width:760px){.slot-h1{font-size:50px}}
 .lead{font-size:19px;color:var(--muted);margin:0 0 20px;max-width:32ch}
 .badge{display:inline-block;background:var(--text);color:var(--bg);border-radius:999px;padding:10px 18px;font-weight:700;font-size:15px}
 .fly{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
 .fly-h1 .w{display:inline-block}
 .fly-fox{z-index:2;border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(43,33,24,.18)}
-.fly-h1{margin:0;font-weight:800;letter-spacing:-.5px;line-height:1.05;text-wrap:balance}
+.fly-h1{margin:0;font-weight:600;line-height:1.05;text-wrap:balance}
 .fly-h1 em,.slot-h1 em{font-style:normal;color:var(--primary);white-space:nowrap}
 .fade{will-change:opacity,transform}
 .also{font-size:15px;line-height:1.45;color:var(--muted);margin:12px 0 0;max-width:36ch}
@@ -55,6 +57,7 @@ header.top .ico{display:block;border-radius:9px;opacity:0}
 @media (min-width:760px){.pal{left:auto;right:calc(max(0px,(100% - 980px)/2) + 278px);width:230px;height:230px}}
 @font-face{font-family:Fredoka;font-weight:600;font-display:swap;src:url(fonts/fredoka-600.woff2) format("woff2")}
 @font-face{font-family:Nunito;font-weight:400;font-display:swap;src:url(fonts/nunito-400.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:600;font-display:swap;src:url(fonts/nunito-600.woff2) format("woff2")}
 @font-face{font-family:Nunito;font-weight:700;font-display:swap;src:url(fonts/nunito-700.woff2) format("woff2")}
 @font-face{font-family:Nunito;font-weight:800;font-display:swap;src:url(fonts/nunito-800.woff2) format("woff2")}
 /* Telefonen: «I dag» for voksne, tegnet i appens egne mål (390 pt bredt) og skalert ned. Alltid lyst tema. */
@@ -237,7 +240,8 @@ var t=w[d.getDay()]+' '+d.getDate()+'. '+m[d.getMonth()];document.getElementById
  var lastW=window.innerWidth,lastH=stage.offsetHeight;
  window.addEventListener('scroll',onScroll,{passive:true});
  window.addEventListener('resize',function(){var w=window.innerWidth,h=stage.offsetHeight;if(w!==lastW||h!==lastH){lastW=w;lastH=h;measure()}});
- if(document.fonts&&document.fonts.ready){document.fonts.ready.then(measure)}
+ // Mål på nytt når Fredoka er lastet: ready kan være ferdig før skriften er bedt om.
+ if(document.fonts){if(document.fonts.ready)document.fonts.ready.then(measure);if(document.fonts.load)document.fonts.load('600 50px Fredoka').then(measure,function(){})}
  measure();
 })();
 </script>

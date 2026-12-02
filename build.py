@@ -3,15 +3,22 @@ src = pathlib.Path(sys.argv[1]); out = pathlib.Path(sys.argv[2]); out.mkdir(exis
 CSS = """
 :root{--bg:#FFFDF7;--surface:#FFFFFF;--surface-muted:#FAF6EF;--text:#2B2118;--muted:#6B5E52;--border:#F1EBE1;--border-strong:#E4DCCF;--primary:#0E6E6E;--primary-pressed:#0A5252;--on-primary:#FFFFFF;--primary-soft:#E3F3F1;--sun-soft:#FFF4D1}
 @media (prefers-color-scheme:dark){:root{--bg:#1C1712;--surface:#28211A;--surface-muted:#322A21;--text:#F5EDE1;--muted:#BFB1A0;--border:#3A3128;--border-strong:#4D4236;--primary:#5CBDB6;--primary-pressed:#4AA59F;--on-primary:#14201F;--primary-soft:#173230;--sun-soft:#3A2F14}}
+@font-face{font-family:Fredoka;font-weight:600;font-display:swap;src:url(fonts/fredoka-600.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:400;font-display:swap;src:url(fonts/nunito-400.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:600;font-display:swap;src:url(fonts/nunito-600.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:700;font-display:swap;src:url(fonts/nunito-700.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:800;font-display:swap;src:url(fonts/nunito-800.woff2) format("woff2")}
+:root{--font-heading:Fredoka,Nunito,system-ui,sans-serif;--font-body:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 var(--font-body)}
 .wrap{max-width:720px;margin:0 auto;padding:24px 20px 48px}
 header{display:flex;align-items:center;gap:12px;padding:8px 0 24px}
-header a.brand{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-weight:800;font-size:20px}
+header a.brand{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-family:var(--font-heading);font-weight:600;font-size:20px}
 header img{width:40px;height:40px;border-radius:10px}
 nav{margin-left:auto;display:flex;gap:16px;font-size:15px}
 a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}
 a:hover{color:var(--text)}
+h1,h2,h3{font-family:var(--font-heading);font-weight:600}
 h1{font-size:34px;line-height:1.2;margin:8px 0 12px}
 h2{font-size:22px;margin:36px 0 8px}
 .lead{font-size:20px;color:var(--muted)}
@@ -35,6 +42,7 @@ def page(title, body, desc, wide=False):
 <meta name="description" content="{desc}">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/fredoka-600.woff2" as="font" type="font/woff2" crossorigin>
 <style>{CSS}</style>
 </head>
 <body>
