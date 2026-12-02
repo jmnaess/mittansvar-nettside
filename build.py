@@ -76,7 +76,7 @@ for name, title, desc in [
 support = """<h1>Support</h1>
 <p class="lead">Trenger du hjelp, har du funnet en feil, eller har du et forslag? Skriv til <a href="mailto:hei@mittansvar.app">hei@mittansvar.app</a>. Vi svarer så fort vi kan, vanligvis innen et par dager.</p>
 <h2>Vanlige spørsmål</h2>
-<div class="card"><b>Hvordan sletter jeg kontoen min?</b><br>Åpne appen og gå til <i>Innstillinger</i> → <i>Slett konto</i>. Er du den siste voksne i husstanden, slettes hele husstanden. Du kan også be om sletting uten appen på <a href="slett-konto.html">siden for sletting av konto</a>. Les mer i <a href="personvern.html#hvor-lenge-vi-lagrer-og-sletting">personvernerklæringen</a>.</div>
+<div class="card"><b>Hvordan sletter jeg kontoen min?</b><br>Åpne appen og gå til «Innstillinger» → «Slett konto». Er du den siste voksne i husstanden, slettes hele husstanden. Du kan også be om sletting uten appen på <a href="slett-konto.html">siden for sletting av konto</a>. Les mer i <a href="personvern.html#hvor-lenge-vi-lagrer-og-sletting">personvernerklæringen</a>.</div>
 <div class="card"><b>Hvordan kommer barna inn i appen?</b><br>Barna trenger ikke e-post. En voksen legger inn barnet og kobler barnets enhet med en QR-kode eller en kode på 8 tegn.</div>
 <div class="card"><b>Fikk du ikke innloggingskoden?</b><br>Sjekk søppelposten. Koden kommer fra noreply@mittansvar.app.</div>
 <div class="card"><b>Personvern</b><br>Spørsmål om personvern sender du til <a href="mailto:personvern@mittansvar.app">personvern@mittansvar.app</a>.</div>
