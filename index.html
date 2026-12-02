@@ -202,6 +202,9 @@ footer{margin:48px 0 32px;padding-top:16px;border-top:1px solid var(--border);co
   var y=window.scrollY-sceneTop,p=clamp(y/total);
   var a=ease(Math.min(1,p/0.7));
   frame.style.transform='scale('+lerp(end.fk,1,a)+')';
+  // Før scroll: rammen er helt ute av bildet og skjules, og scenen har den gule fargen også under nedre kant
+  // (Safari på iPhone viste bakgrunnsfargen til siden bak adresselinja nederst).
+  frame.style.visibility=a>0?'visible':'hidden';scene.style.background=a<1?'var(--sun-soft)':'';
   var fk=lerp(1,end.fox.w/end.fs,a);
   flyFox.style.transform='translate3d('+lerp(end.foxStart.x,end.fox.x,a)+'px,'+lerp(end.foxStart.y,end.fox.y,a)+'px,0) scale('+fk+')';
   var hk=lerp(1,1/end.hs,a);
