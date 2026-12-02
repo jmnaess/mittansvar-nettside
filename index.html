@@ -108,6 +108,17 @@ footer{margin:48px 0 32px;padding-top:16px;border-top:1px solid var(--border);co
 .static header.top .name,.static header.top .ico{opacity:1}
 .static .fly-fox{display:none}
 .static .hint,.static .frame{display:none}
+/* Liggende mobil (lavt vindu): tekst til venstre, mindre telefon til høyre, beveren ved telefonen, uten nettbrett. */
+@media (max-height:520px) and (orientation:landscape){
+ .pad{display:none}
+ .also{display:none}
+ .final{grid-template-columns:1fr;align-content:start;padding-top:58px}
+ .final>div:first-child{max-width:calc(100% - 230px)}
+ .slot-h1{font-size:30px;margin:0 0 6px}
+ .lead{font-size:15px;line-height:1.4;margin:0 0 10px;max-width:44ch}
+ .phone{zoom:.7;left:auto;right:34px;margin-left:0}
+ .pal{width:118px;height:118px;left:auto;right:176px}
+}
 </style>
 </head>
 <body>
