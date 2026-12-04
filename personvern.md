@@ -1,6 +1,6 @@
 # Personvernerklæring
 
-Sist oppdatert: 2. desember 2026
+Sist oppdatert: 5. desember 2026
 
 ## Om denne erklæringen
 
@@ -26,7 +26,7 @@ Denne erklæringen forklarer hvilke opplysninger appen lagrer, hvorfor, hvem som
 | Kode for voksenmodus | En kode på seks sifre for hver voksen som velger det, lagret som en enveiskode (hash). Feil forsøk på familieskjermen, med tidspunkt, skjerm og hvilken voksen som ble valgt | For at en voksen kan legge inn oppgaver rett på familieskjermen, og for å hindre gjetting |
 | Varsler | En teknisk adresse (push-token) for hver enhet som har slått på «Beskjeder fra familien», og en kortvarig kø over hva det skal varsles om. Køen har bare interne henvisninger, ingen tekst | For å gi beskjed når noe i hjemmet venter på deg |
 
-Påminnelser om dagens oppgaver lages og lagres bare på din egen enhet. Valget av lyst eller mørkt tema lagres også bare på enheten.
+Påminnelser om dagens oppgaver lages og lagres på din egen enhet. Har du ikke åpnet appen på en uke, kan påminnelsen komme fra serveren vår i stedet. Se «Reklame, sporing og varsler». Valget av lyst eller mørkt tema lagres bare på enheten.
 
 Vi samler ikke inn posisjon, kontakter, helseopplysninger eller annet som ikke trengs for å bruke appen.
 
@@ -119,7 +119,7 @@ Mener du at vi behandler opplysninger i strid med loven, kan du klage til [Datat
 - Appen har ingen reklame.
 - Vi bruker ikke sporing, analyseverktøy eller informasjonskapsler som følger deg utenfor appen. Denne nettsiden bruker heller ingen informasjonskapsler eller analyseverktøy.
 - Vi lager ikke profiler av deg eller barna dine, og bruker ikke opplysningene til markedsføring.
-- Påminnelser om oppgaver lages på enheten din og sendes ikke via våre servere. Det gjelder også barnas enheter, og du kan velge flere tidspunkter per dag. Påminnelsen kan nevne navnet på oppgaver og vises på låseskjermen, så du kan velge at den bare viser antall. Du kan slå påminnelser av i appen eller i telefonens innstillinger.
+- Påminnelser om oppgaver lages på enheten din den første uka etter at du sist åpnet appen. Har du ikke åpnet appen på en uke, sender vi påminnelsen fra serveren vår, høyst noen få ganger og aldri etter 30 dager. En påminnelse fra serveren inneholder ikke navn på oppgaver eller beløp. Det gjelder også barnas enheter. Påminnelsen som lages på enheten, kan nevne navnet på oppgaver og vises på låseskjermen, så du kan velge at den bare viser antall, og du kan velge flere tidspunkter per dag. Du kan slå påminnelser av i appen eller i telefonens innstillinger.
 
 **Beskjeder fra familien.** Appen kan sende varsler når noe skjer hos andre i hjemmet: til voksne når et barn spør om lønn eller har gjort en oppgave som venter på godkjenning, og til den som får en ny oppgave eller får ja til et forslag, og til voksne når en oppgave er lagt inn i voksenmodus på familieskjermen. Varslene sendes fra vår server via Expo til Apple (iPhone og iPad) eller Google (Android), som leverer dem til enheten. Expo og Apple eller Google får enhetens push-token og teksten i varselet. På Android får Google også en teknisk ID for installasjonen av appen. Teksten inneholder fornavnet eller kallenavnet til den det gjelder, også barn, for eksempel «Ella har gjort en oppgave som venter på godkjenning.» Den inneholder aldri oppgavens tittel, beløp, e-postadresse eller navnet på hjemmet. Expo, Apple og Google er amerikanske selskaper, så disse opplysningene kan bli behandlet i USA.
 
