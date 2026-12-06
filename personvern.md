@@ -1,6 +1,6 @@
 # Personvernerklæring
 
-Sist oppdatert: 5. desember 2026
+Sist oppdatert: 6. desember 2026
 
 ## Om denne erklæringen
 
@@ -24,9 +24,9 @@ Denne erklæringen forklarer hvilke opplysninger appen lagrer, hvorfor, hvem som
 | Beredskapslager | Hvilke varer fra DSBs råd om egenberedskap husstanden har på plass, og eventuelle holdbarhetsdatoer. Vi lagrer bare om «Legemidler for minst sju dager» er på plass, ikke hvilke legemidler noen bruker | For å holde oversikt over beredskapslageret og minne voksne på varer som går ut på dato |
 | Enheter | En teknisk kobling mellom barnets enhet eller familieskjermen og husstanden | For at barnet kan bruke appen uten egen e-post |
 | Kode for voksenmodus | En kode på seks sifre for hver voksen som velger det, lagret som en enveiskode (hash). Feil forsøk på familieskjermen, med tidspunkt, skjerm og hvilken voksen som ble valgt | For at en voksen kan legge inn oppgaver rett på familieskjermen, og for å hindre gjetting |
-| Varsler | En teknisk adresse (push-token) for hver enhet som har slått på «Beskjeder fra familien», og en kortvarig kø over hva det skal varsles om. Køen har bare interne henvisninger, ingen tekst | For å gi beskjed når noe i hjemmet venter på deg |
+| Varsler | En teknisk adresse (push-token) for hver enhet der telefonen tillater varsler og «Beskjeder fra familien» er på. Bryteren står på som standard. Slår du den av, slettes adressen. Sammen med adressen lagrer vi når enheten sist meldte seg (oppdateres høyst én gang i døgnet når appen brukes), og om «Daglig påminnelse» er på eller av på enheten. Vi har også en kortvarig kø over hva det skal varsles om. Køen har bare interne henvisninger, ingen tekst | For å gi beskjed når noe i hjemmet venter på deg, for å vite når påminnelsen skal komme fra serveren, og for å la være når den er slått av |
 
-Påminnelser om dagens oppgaver lages og lagres på din egen enhet. Har du ikke åpnet appen på en uke, kan påminnelsen komme fra serveren vår i stedet. Se «Reklame, sporing og varsler». Valget av lyst eller mørkt tema lagres bare på enheten.
+Påminnelser om dagens oppgaver lages og lagres på din egen enhet. Har du slått på «Daglig påminnelse» og ikke åpnet appen på en uke, kan påminnelsen komme fra serveren vår i stedet. Se «Reklame, sporing og varsler». Valget av lyst eller mørkt tema lagres bare på enheten.
 
 Vi samler ikke inn posisjon, kontakter, helseopplysninger eller annet som ikke trengs for å bruke appen.
 
@@ -119,13 +119,13 @@ Mener du at vi behandler opplysninger i strid med loven, kan du klage til [Datat
 - Appen har ingen reklame.
 - Vi bruker ikke sporing, analyseverktøy eller informasjonskapsler som følger deg utenfor appen. Denne nettsiden bruker heller ingen informasjonskapsler eller analyseverktøy.
 - Vi lager ikke profiler av deg eller barna dine, og bruker ikke opplysningene til markedsføring.
-- Påminnelser om oppgaver lages på enheten din den første uka etter at du sist åpnet appen. Har du ikke åpnet appen på en uke, sender vi påminnelsen fra serveren vår, høyst noen få ganger og aldri etter 30 dager. En påminnelse fra serveren inneholder ikke navn på oppgaver eller beløp. Det gjelder også barnas enheter. Påminnelsen som lages på enheten, kan nevne navnet på oppgaver og vises på låseskjermen, så du kan velge at den bare viser antall, og du kan velge flere tidspunkter per dag. Du kan slå påminnelser av i appen eller i telefonens innstillinger.
+- Påminnelser om oppgaver lages på enheten din den første uka etter at du sist åpnet appen. Har du slått på «Daglig påminnelse» og ikke åpnet appen på en uke, sender vi påminnelsen fra serveren vår, høyst noen få ganger og aldri etter 30 dager. Det krever også at «Beskjeder fra familien» er på, for ellers har vi ingen adresse å sende til. En påminnelse fra serveren inneholder ikke navn på oppgaver eller beløp. Det gjelder også barnas enheter. Familieskjermer får aldri påminnelsen. Påminnelsen som lages på enheten, kan nevne navnet på oppgaver og vises på låseskjermen, så du kan velge at den bare viser antall, og du kan velge flere tidspunkter per dag. Du kan slå påminnelser av i appen eller i telefonens innstillinger.
 
 **Beskjeder fra familien.** Appen kan sende varsler når noe skjer hos andre i hjemmet: til voksne når et barn spør om lønn eller har gjort en oppgave som venter på godkjenning, og til den som får en ny oppgave eller får ja til et forslag, og til voksne når en oppgave er lagt inn i voksenmodus på familieskjermen. Varslene sendes fra vår server via Expo til Apple (iPhone og iPad) eller Google (Android), som leverer dem til enheten. Expo og Apple eller Google får enhetens push-token og teksten i varselet. På Android får Google også en teknisk ID for installasjonen av appen. Teksten inneholder fornavnet eller kallenavnet til den det gjelder, også barn, for eksempel «Ella har gjort en oppgave som venter på godkjenning.» Den inneholder aldri oppgavens tittel, beløp, e-postadresse eller navnet på hjemmet. Expo, Apple og Google er amerikanske selskaper, så disse opplysningene kan bli behandlet i USA.
 
 Familieskjermen kan få varsel når et barn har fått en ny oppgave, med barnets fornavn. Skjermen er en felles enhet, så varselet kan leses av alle som ser den. Den får aldri varsler om lønn, forslag eller godkjenning.
 
-Du slår varslene av og på med «Beskjeder fra familien» i Innstillinger, og på familieskjermen under tannhjulet. Vi sletter push-tokenet når du slår av varslene, logger ut, sletter kontoen eller kobler fra enheten, når Expo melder at det ikke lenger virker, og når appen ikke har vært åpnet på enheten på 90 dager. Køen tømmes automatisk etter 7 dager.
+Du slår varslene av og på med «Beskjeder fra familien» i Innstillinger, og på familieskjermen under tannhjulet. Vi sletter push-tokenet når du slår av varslene, logger ut, sletter kontoen eller kobler fra enheten, når Expo melder at det ikke lenger virker, og når appen ikke har vært åpnet på enheten på 90 dager. Har du flere enn 10 enheter, slettes de eldste. Sammen med tokenet slettes tidspunktet enheten sist meldte seg og valget for «Daglig påminnelse». Får ikke appen kontakt med serveren når du logger ut, kan tokenet bli liggende i opptil 90 dager, men vi sender ingenting til en enhet som ikke er innlogget. Køen tømmes automatisk etter 7 dager.
 
 **QR-skanning på Android.** Når du skanner en QR-kode i Android-appen, tolkes bildet på telefonen og sendes ikke ut. Skanneren bruker Googles ML Kit. Google oppgir at biblioteket samler tekniske bruksdata om seg selv, som enhetsmodell, ytelse og feil.
 
