@@ -5,6 +5,17 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MittAnsvar – oppgaver, ukepenger og vedlikehold for familien</title>
 <meta name="description" content="Hva er mitt ansvar i dag? Oppgaver, ukepenger og vedlikehold av hjemmet for hele familien.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MittAnsvar">
+<meta property="og:locale" content="nb_NO">
+<meta property="og:title" content="MittAnsvar – hva er mitt ansvar i dag?">
+<meta property="og:description" content="Oppgaver, ukepenger og vedlikehold av hjemmet for hele familien.">
+<meta property="og:url" content="https://mittansvar.app/">
+<meta property="og:image" content="https://mittansvar.app/delingsbilde.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MittAnsvar-ikonet med beveren, overskriften «Hva er mitt ansvar i dag?» og appen på en telefon">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/fredoka-600.woff2" as="font" type="font/woff2" crossorigin>
@@ -119,6 +130,9 @@ footer{margin:48px 0 32px;padding-top:16px;border-top:1px solid var(--border);co
  .phone{zoom:.7;left:auto;right:34px;margin-left:0}
  .pal{width:118px;height:118px;left:auto;right:calc(max(0px,(100% - 980px)/2) + 176px)}
 }
+/* Merket skal stå på én linje også på smale mobiler */
+@media (max-width:759px){.final .badge{white-space:nowrap;font-size:12.5px;padding:7px 12px;letter-spacing:-.1px}}
+@media (max-width:374px){.final .badge{font-size:11.5px;padding:6px 10px}}
 </style>
 </head>
 <body>
@@ -137,8 +151,8 @@ footer{margin:48px 0 32px;padding-top:16px;border-top:1px solid var(--border);co
      <h1 class="slot-h1 round" id="slotH1">Hva er <em>mitt ansvar</em> <span style="white-space:nowrap">i dag?</span></h1>
      <div class="fade" id="rest">
       <p class="lead">Barna lærer å ta ansvar. De voksne får hjelp til å huske – fra dagens oppgaver til vedlikeholdet av hus, hytte og bil.</p>
-      <span class="badge">Kommer snart til iPhone, iPad og Android</span>
-      <p class="also">Familieskjermen kan også vises i en nettleser, for eksempel på et nettbrett eller en skjerm på veggen.</p>
+      <span class="badge">Kommer snart til iPhone, iPad og Android-telefoner.</span>
+      <p class="also">Familieskjermen kan også vises i en nettleser, for eksempel på en PC, et nettbrett eller en skjerm på veggen.</p>
      </div>
     </div>
     <div class="phone" id="phone"><div class="screen" aria-hidden="true"><div class="sb"><span>09:41</span><svg viewBox="0 0 66 12" width="50" height="9" aria-hidden="true"><rect x="0" y="7.5" width="3" height="4.5" rx=".8" fill="#2B2118"/><rect x="4.6" y="5" width="3" height="7" rx=".8" fill="#2B2118"/><rect x="9.2" y="2.5" width="3" height="9.5" rx=".8" fill="#2B2118"/><rect x="13.8" y="0" width="3" height="12" rx=".8" fill="#2B2118"/><path d="M23 4.2a9.5 9.5 0 0 1 14 0M25.4 6.9a6 6 0 0 1 9.2 0M27.9 9.5a2.8 2.8 0 0 1 4.2 0" fill="none" stroke="#2B2118" stroke-width="1.9" stroke-linecap="round"/><rect x="42.6" y=".6" width="20" height="10.8" rx="3.2" fill="none" stroke="#2B2118" stroke-opacity=".4" stroke-width="1.1"/><rect x="44.3" y="2.3" width="16.6" height="7.4" rx="1.8" fill="#2B2118"/><rect x="63.8" y="4" width="1.6" height="4" rx=".8" fill="#2B2118" fill-opacity=".45"/></svg></div><img src="telefon.jpg" width="768" height="1197" alt=""></div></div>

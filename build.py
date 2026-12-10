@@ -40,6 +40,11 @@ def page(title, body, desc, wide=False):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
+<meta property="og:site_name" content="MittAnsvar">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:image" content="https://mittansvar.app/delingsbilde.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/fredoka-600.woff2" as="font" type="font/woff2" crossorigin>
@@ -78,7 +83,7 @@ support = """<h1>Support</h1>
 <h2>Vanlige spørsmål</h2>
 <div class="card"><b>Hvordan sletter jeg kontoen min?</b><br>Åpne appen og gå til «Innstillinger» → «Slett konto». Er du den siste voksne i husstanden, slettes hele husstanden. Du kan også be om sletting uten appen på <a href="slett-konto.html">siden for sletting av konto</a>. Les mer i <a href="personvern.html#hvor-lenge-vi-lagrer-og-sletting">personvernerklæringen</a>.</div>
 <div class="card"><b>Hvordan kommer barna inn i appen?</b><br>Barna trenger ikke e-post. En voksen legger inn barnet og kobler barnets enhet med en QR-kode eller en kode på 8 tegn.</div>
-<div class="card"><b>Hvordan viser jeg familieskjermen i en nettleser?</b><br>Åpne <a href="https://skjerm.mittansvar.app">skjerm.mittansvar.app</a> i nettleseren på nettbrettet eller skjermen, og velg «Sett opp familieskjerm». Du trenger en kode fra en voksen: «Husstand» → «Legg til familieskjerm» i appen. Adressen viser bare familieskjermen. Alt annet gjør du i appen.</div>
+<div class="card"><b>Hvordan viser jeg familieskjermen i en nettleser?</b><br>Åpne <a href="https://skjerm.mittansvar.app">skjerm.mittansvar.app</a> i nettleseren på PC-en, nettbrettet eller skjermen, og velg «Sett opp familieskjerm». Du trenger en kode fra en voksen: «Husstand» → «Legg til familieskjerm» i appen. Adressen viser bare familieskjermen. Alt annet gjør du i appen.</div>
 <div class="card"><b>Fikk du ikke innloggingskoden?</b><br>Sjekk søppelposten. Koden kommer fra noreply@mittansvar.app.</div>
 <div class="card"><b>Personvern</b><br>Spørsmål om personvern sender du til <a href="mailto:personvern@mittansvar.app">personvern@mittansvar.app</a>.</div>
 """
