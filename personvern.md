@@ -1,6 +1,6 @@
 # Personvernerklæring
 
-Sist oppdatert: 13. desember 2026
+Sist oppdatert: 19. desember 2026
 
 ## Om denne erklæringen
 
@@ -22,6 +22,7 @@ Denne erklæringen forklarer hvilke opplysninger appen lagrer, hvorfor, hvem som
 | Barnas egne oppgaver og spørsmål om lønn | Kort tekst barnet skriver selv (maks 60 tegn), om det er gjort, eventuelt ønsket lønn, og om det ble lagt inn fra familieskjermen | For at barna selv kan ta initiativ og spørre om lønn |
 | Hjemprofil | Boligtype og om dere har hage, kjæledyr, bil, hytte, varmepumpe, peis, ventilasjon, vannbåren varme, brønn og type avløp | For å foreslå relevante vedlikeholds- og hverdagsoppgaver, for eksempel å gå tur med hunden |
 | Beredskapslager | Hvilke varer fra DSBs råd om egenberedskap husstanden har på plass, og eventuelle holdbarhetsdatoer. For DSBs vare «Legemidler for minst sju dager» lagrer vi bare om den er på plass, ikke hvilke legemidler noen bruker. I tillegg egne varer som de voksne legger til, med et kort navn de skriver selv | For å holde oversikt over beredskapslageret og minne voksne på varer som går ut på dato |
+| Spørsmål om hvorfor dere ikke kom i gang | Hvilket av fire faste svar en voksen valgte, når, og hvilket hjem og hvilken voksen det gjelder. Ingen fritekst | For å forbedre appen |
 | Enheter | En teknisk kobling mellom barnets enhet eller familieskjermen og husstanden | For at barnet kan bruke appen uten egen e-post |
 | Kode for voksenmodus | En kode på seks sifre for hver voksen som velger det, lagret som en enveiskode (hash). Hvilken voksen sin kode som ble brukt, på oppgaver, avkrysninger og utsettelser gjort på familieskjermen. Feil forsøk på familieskjermen, med tidspunkt, skjerm og hvilken voksen som ble valgt | For at en voksen kan legge inn, krysse av og utsette oppgaver rett på familieskjermen, for å vise hvem som gjorde det, og for å hindre gjetting |
 | Varsler | En teknisk adresse (push-token) for hver enhet der telefonen tillater varsler og «Beskjeder fra familien» er på. Bryteren står på som standard. Slår du den av, slettes adressen. Sammen med adressen lagrer vi når enheten sist meldte seg (oppdateres høyst én gang i døgnet når appen brukes), og om «Daglig påminnelse» er på eller av på enheten. Vi har også en kortvarig kø over hva det skal varsles om. Køen har bare interne henvisninger, ingen tekst | For å gi beskjed når noe i hjemmet venter på deg, for å vite når påminnelsen skal komme fra serveren, og for å la være når den er slått av |
@@ -37,6 +38,8 @@ Lenker til DSB i appen åpnes i nettleseren din. Appen sender ingen opplysninger
 ## Grunnlaget for behandlingen
 
 Vi behandler opplysningene for å levere tjenesten du har bedt om. Grunnlaget er avtalen med deg som voksen bruker (personvernforordningen artikkel 6 nr. 1 bokstav b).
+
+Svarene på spørsmålet «Hva har stoppet dere?» (se «Hvem ser hva i husstanden») behandler vi på grunnlag av berettiget interesse (personvernforordningen artikkel 6 nr. 1 bokstav f). Interessen er å forstå hvorfor noen hjem ikke kommer i gang, slik at vi kan gjøre appen bedre. Du har rett til å protestere mot denne behandlingen.
 
 Profilbilder er frivillige. De lagres bare når en voksen i husstanden velger å legge dem inn, og kan fjernes når som helst.
 
@@ -72,6 +75,8 @@ Ingen utenfor husstanden ser opplysningene deres. Tilgangen styres i databasen, 
 **Voksenmodus på familieskjermen.** En voksen kan velge en personlig kode på seks sifre i appen og bruke den til å legge inn, krysse av og utsette oppgaver rett på familieskjermen, uten telefonen. Koden lagres som en enveiskode (hash), ikke i klartekst. Den vises aldri i appen eller på familieskjermen. Bruk likevel ikke en kode du bruker andre steder, for eksempel til bankkort eller telefon. Skjermen viser hvilke voksne som har valgt kode. Mens voksenmodus er åpen, kan den som står ved skjermen, legge inn oppgaver for alle i husstanden, også med lønn til barna, til skjermen låses. I alle hjem låses den når noen trykker «Lås», når appen eller nettleserfanen lastes på nytt, når den voksne fjernes eller fjerner eller bytter koden sin, og når koden sperres etter for mange feil forsøk. I hjem med barn låses den i tillegg etter to minutter uten bruk, ved midnatt og når appen eller nettleserfanen går i bakgrunnen. Kommer et barn inn i hjemmet mens voksenmodus står på, gjelder dette også fra da av. Koden holdes bare i minnet på skjermen mens voksenmodus er åpen, og lagres ikke på enheten. Oppgaver fra årshjulet vises på familieskjermen. De krysses av i appen, eller på skjermen av en voksen som har låst opp Voksenmodus med koden sin. I Voksenmodus kan en voksen legge inn, krysse av og utsette oppgaver. Krysses en oppgave med lønn av i voksenmodus, venter lønnen på godkjenning i appen, som når barnet krysser av selv. Vi lagrer hvilken voksen sin kode som ble brukt, på oppgaven, avkrysningen og utsettelsen, slik at de voksne i hjemmet kan se hvem som gjorde det. Merkingen slettes sammen med oppgaven, personen, kontoen eller hjemmet. Koden lagres aldri på skjermen. Når en oppgave legges inn slik, får de som har slått på «Beskjeder fra familien», varsel, også den koden tilhører. Oppgaver kan ikke redigeres eller slettes på skjermen. I Voksenmodus kan fristen utsettes. Feil forsøk lagres med tidspunkt, skjerm og hvilken voksen som ble valgt, for å hindre gjetting. Etter for mange feil forsøk sperres koden til den voksne velger en ny i appen.
 
 **Familieskjerm i nettleser.** Familieskjermen kan også åpnes i en nettleser på [skjerm.mittansvar.app](https://skjerm.mittansvar.app), for eksempel på en skjerm på veggen. Den kobles til med en kode fra en voksen, på samme måte som i appen, og viser og gjør det samme, også voksenmodus. Uten kode viser adressen ingenting om noen husstand. Innloggingen til skjermen og innstillingene for den lagres i nettleserens lager på den enheten. Den som har tilgang til nettleseren på enheten, kan derfor bruke skjermen til en voksen kobler den fra. Innloggingen fjernes når skjermen kobles fra, og alt fjernes når nettleserdata slettes. Nettutgaven leveres av Cloudflare, som ser IP-adressen og tekniske opplysninger om forespørselen når siden lastes. Det dere har lagt inn i appen, hentes rett fra Supabase og går ikke via Cloudflare.
+
+**Spørsmål om hvorfor dere ikke kom i gang.** Har ingen i hjemmet krysset av noe etter tre dager, kan en voksen få spørsmålet «Hva har stoppet dere?» med fire faste svar. Vi lagrer hvilket svar du valgte, når du svarte, og hvilket hjem og hvilken voksen det gjelder. Det finnes ingen fritekst. Vi bruker svarene til å forbedre appen. Ingen andre i hjemmet ser svaret ditt. Barn og familieskjermen får aldri spørsmålet. Svaret slettes sammen med kontoen din eller hjemmet.
 
 ## Hvor opplysningene lagres
 
