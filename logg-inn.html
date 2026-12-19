@@ -1,0 +1,91 @@
+<!doctype html>
+<!--
+  mittansvar.app/logg-inn.html: innloggingslenken i e-posten med koden (supabase/templates/login_code.html).
+  Kopieres uendret til nettside-repoet (rot, ved siden av index.html). Laget i app-repoet, se
+  src/features/auth/loginLink.ts.
+
+  Sikkerhet:
+  - Statisk side som aldri kaller Supabase. Gmail og e-postskannere kan åpne den på forhånd uten å bruke
+    opp koden. Koden brukes først når appen sender den.
+  - Koden står etter # (#kode=123456), som nettleseren ikke sender til serveren. Den fjernes fra adressen
+    med en gang, og siden sender ingen referrer og skal ikke indekseres.
+  - Ingen automatisk videresending: Gmails egen nettleser stopper det. Et trykk på knappen virker.
+  - Appen logger bare inn på mobilen som ba om koden. Ellers ber den om e-posten på nytt.
+-->
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>Logg inn i MittAnsvar</title>
+<style>
+  :root {
+    --background: #FFFDF7; --surface: #FFFFFF; --border: #F1EBE1; --text: #2B2118; --text-muted: #6B5E52;
+    --primary: #0E6E6E; --primary-pressed: #0A5252; --on-primary: #FFFFFF;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --background: #1C1712; --surface: #28211A; --border: #3A3128; --text: #F5EDE1; --text-muted: #BFB1A0;
+      --primary: #5CBDB6; --primary-pressed: #4AA59F; --on-primary: #14201F;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px;
+    background: var(--background); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 17px; line-height: 1.5;
+  }
+  main {
+    width: 100%; max-width: 420px; padding: 28px 24px; text-align: center;
+    background: var(--surface); border: 1px solid var(--border); border-radius: 20px;
+  }
+  h1 { font-size: 24px; margin: 0 0 12px; }
+  p { margin: 0 0 16px; }
+  .muted { color: var(--text-muted); font-size: 15px; }
+  .code { font-size: 32px; font-weight: bold; letter-spacing: 6px; margin: 8px 0 20px; }
+  .button {
+    display: block; padding: 14px 20px; margin: 0 0 16px; border-radius: 14px; text-decoration: none;
+    font-weight: bold; background: var(--primary); color: var(--on-primary);
+  }
+  .button:active, .button:hover { background: var(--primary-pressed); }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Logg inn i MittAnsvar</h1>
+  <div id="mobile" hidden>
+    <a id="open" class="button" href="mittansvar://sign-in">Åpne MittAnsvar</a>
+    <p class="muted">Skjer det ingenting? Skriv inn koden i appen i stedet:</p>
+  </div>
+  <p id="desktop" class="muted" hidden>Åpne e-posten på mobilen, eller skriv inn koden i appen i stedet:</p>
+  <p id="code" class="code" hidden></p>
+  <p id="missing" class="muted" hidden>Skriv inn koden fra e-posten i appen i stedet.</p>
+</main>
+<script>
+  (function () {
+    var match = /(?:^#|&)kode=(\d{6})(?:&|$)/.exec(window.location.hash);
+    // Koden skal ikke bli stående i adressen eller historikken.
+    if (window.location.hash && window.history.replaceState) {
+      window.history.replaceState(null, '', window.location.pathname);
+    }
+    if (!match) {
+      document.getElementById('missing').hidden = false;
+      return;
+    }
+    var code = match[1];
+    var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) ||
+      (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1); // iPad med «skrivebordsside»
+    document.getElementById('code').textContent = code;
+    document.getElementById('code').hidden = false;
+    if (mobile) {
+      document.getElementById('open').href = 'mittansvar://sign-in?code=' + code;
+      document.getElementById('mobile').hidden = false;
+    } else {
+      document.getElementById('desktop').hidden = false;
+    }
+  })();
+</script>
+</body>
+</html>
