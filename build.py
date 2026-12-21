@@ -14,7 +14,7 @@ body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 var(--font-bo
 .wrap{max-width:720px;margin:0 auto;padding:24px 20px 48px}
 header{display:flex;align-items:center;gap:12px;padding:8px 0 24px}
 header a.brand{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-family:var(--font-heading);font-weight:600;font-size:20px}
-header img{width:40px;height:40px;border-radius:10px}
+header img{width:40px;height:40px;border-radius:10px;box-shadow:0 0 0 1px rgba(43,33,24,.10),0 2px 6px rgba(43,33,24,.12)}
 nav{margin-left:auto;display:flex;gap:16px;font-size:15px}
 a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}
 a:hover{color:var(--text)}
