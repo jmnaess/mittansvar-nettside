@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/fredoka-600.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root{--bg:#FFFDF7;--surface:#FFFFFF;--surface-muted:#FAF6EF;--text:#2B2118;--muted:#6B5E52;--border:#F1EBE1;--border-strong:#E4DCCF;--primary:#0E6E6E;--primary-pressed:#0A5252;--on-primary:#FFFFFF;--primary-soft:#E3F3F1;--sun-soft:#FFF4D1;--shadow:0 2px 10px rgba(43,33,24,.07)}
+:root{--bg:#FFFDF7;--surface:#FFFFFF;--surface-muted:#FAF6EF;--text:#2B2118;--muted:#6B5E52;--border:#F1EBE1;--border-strong:#E4DCCF;--primary:#1B6B45;--primary-pressed:#134F33;--on-primary:#FFFFFF;--primary-soft:#E3F1E8;--sun-soft:#FFF4D1;--shadow:0 2px 10px rgba(43,33,24,.07)}
 :root{color-scheme:light}
 :root{--font-heading:Fredoka,Nunito,system-ui,sans-serif;--font-body:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box}
@@ -109,8 +109,8 @@ header.top .ico{display:block;border-radius:9px;box-shadow:0 0 0 1px rgba(43,33,
 .tile b{display:block;font-size:18px;margin-bottom:4px}
 .tile span{color:var(--muted);font-size:15px}
 .cta{text-align:center;margin:40px 0 8px}
-.cta a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:22px;background:var(--primary);color:var(--on-primary);text-decoration:none;font-weight:700;font-size:16px;line-height:22px}
-.cta a:hover,.cta a:active{background:var(--primary-pressed);color:var(--on-primary)}
+
+
 .cta p{color:var(--muted);font-size:15px;margin:10px 0 0}
 footer{margin:48px 0 32px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:14px}
 /* Redusert bevegelse / uten JS: vis slutt-tilstanden */
@@ -135,6 +135,7 @@ footer{margin:48px 0 32px;padding-top:16px;border-top:1px solid var(--border);co
 /* Merket skal stå på én linje også på smale mobiler */
 @media (max-width:759px){.final .badge{white-space:nowrap;font-size:12.5px;padding:7px 12px;letter-spacing:-.1px}}
 @media (max-width:374px){.final .badge{font-size:11.5px;padding:6px 10px}}
+.stores{display:flex;gap:10px;flex-wrap:wrap}.store{display:inline-flex;flex-direction:column;justify-content:center;min-width:150px;min-height:52px;padding:6px 18px;border-radius:14px;background:var(--text);color:#FFFFFF;text-decoration:none;font-weight:800;font-size:18px;line-height:1.15}.store small{font-weight:600;font-size:12px;opacity:.85}.store:hover,.store:active{background:#000;color:#FFFFFF}.cta .stores{justify-content:center;margin-top:14px}.cta h2{margin:0;font-size:26px}@media (max-width:759px){.final .free{display:none}.final .store{min-width:0;flex:1 1 0;min-height:46px;padding:5px 12px;font-size:16px;border-radius:12px}.final .store small{font-size:11px}}
 </style>
 </head>
 <body>
@@ -153,7 +154,8 @@ footer{margin:48px 0 32px;padding-top:16px;border-top:1px solid var(--border);co
      <h1 class="slot-h1 round" id="slotH1">Hva er <em>mitt ansvar</em> <span style="white-space:nowrap">i dag?</span></h1>
      <div class="fade" id="rest">
       <p class="lead">Barna lærer å ta ansvar. De voksne får hjelp til å huske – fra dagens oppgaver til vedlikeholdet av hus, hytte og bil.</p>
-      <span class="badge">Kommer snart til iPhone, iPad og Android-telefoner.</span>
+      <div class="stores"><a class="store" href="https://apps.apple.com/app/mittansvar/id6838641595"><small>Last ned i</small>App Store</a><a class="store" href="https://play.google.com/store/apps/details?id=no.mittansvar.app"><small>Last ned på</small>Google Play</a></div>
+      <p class="also free">Gratis for iPhone, iPad og Android-telefoner.</p>
       <p class="also">Familieskjermen kan også vises i en nettleser, for eksempel på en PC, et nettbrett eller en skjerm på veggen.</p>
      </div>
     </div>
@@ -172,7 +174,7 @@ footer{margin:48px 0 32px;padding-top:16px;border-top:1px solid var(--border);co
   <div class="tile"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/></svg></div><b>Du trenger ikke huske alt</b><span>Oversikten ligger i appen, ikke i hodet til én voksen. Alle ser sitt.</span></div>
   <div class="tile"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l6 3"/></svg></div><b>Ingenting blir glemt</b><span>Årshjulet minner om vedlikehold av hus, hytte og bil – når det er tid.</span></div>
  </div>
- <div class="cta"><a href="mailto:hei@mittansvar.app?subject=Jeg%20vil%20teste%20MittAnsvar">Vil du teste appen?</a><p>Skriv til hei@mittansvar.app, så tar vi kontakt.</p></div>
+ <div class="cta"><h2 class="round">Last ned MittAnsvar</h2><div class="stores"><a class="store" href="https://apps.apple.com/app/mittansvar/id6838641595"><small>Last ned i</small>App Store</a><a class="store" href="https://play.google.com/store/apps/details?id=no.mittansvar.app"><small>Last ned på</small>Google Play</a></div><p>Appen er gratis. Spørsmål eller forslag? Skriv til <a href="mailto:hei@mittansvar.app">hei@mittansvar.app</a>.</p></div>
  <footer>MittAnsvar er laget av John Martin Næss, som en privat app. Den er ikke tilknyttet noen offentlig etat.<br>
  <a href="mailto:hei@mittansvar.app">hei@mittansvar.app</a> · <a href="personvern.html">Personvern</a> · <a href="vilkar.html">Vilkår</a> · <a href="slett-konto.html">Slett konto</a> · <a href="support.html">Support</a></footer>
 </main>
