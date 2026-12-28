@@ -1,6 +1,6 @@
 # Brukervilkår
 
-Sist oppdatert: 1. desember 2026
+Sist oppdatert: 28. desember 2026
 
 Disse vilkårene gjelder når du bruker appen MittAnsvar. Når du oppretter en konto, godtar du dem. Les også [personvernerklæringen](personvern.html), som forklarer hvilke opplysninger appen lagrer og hvordan de behandles.
 
@@ -34,6 +34,8 @@ MittAnsvar viser hva barna har tjent ut fra beløpene dere selv setter. Appen fl
 Forslagene til vedlikehold og beredskapslageret er generelle råd, blant annet bygget på DSBs råd om egenberedskap. MittAnsvar er en privat app og er ikke tilknyttet DSB eller andre offentlige etater.
 
 Rådene erstatter ikke fagfolk, produsentens anvisninger eller pålegg fra myndighetene. Du er selv ansvarlig for sikkerheten i hjemmet ditt, for eksempel at røykvarsleren virker.
+
+Rådene bygger på det kildene skrev da vi sist sjekket dem. Råd og regler kan endre seg uten at appen er oppdatert. Sjekk derfor hva som gjelder nå hos kilden, særlig når det handler om brann, strøm, vann og beredskap.
 
 ## Det dere skriver i appen
 
